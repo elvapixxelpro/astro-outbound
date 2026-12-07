@@ -1,0 +1,26 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+---
+
+<BaseLayout
+  title="Syarat & Ketentuan Layanan | Outbound Malang"
+  description="Syarat dan ketentuan pemesanan, pembatalan, penjadwalan ulang, dan keselamatan peserta Outbound Malang."
+>
+  <section class="bg-white py-10 sm:py-14">
+    <div class="mx-auto max-w-4xl px-5 sm:px-6 lg:px-8">
+      <Breadcrumbs items={[{ label: 'Beranda', href: '/' }, { label: 'Syarat & Ketentuan' }]} />
+      <h1 class="font-display text-3xl font-extrabold text-slate-900 sm:text-4xl">Syarat &amp; Ketentuan</h1>
+      <div class="prose prose-slate mt-6 max-w-none">
+        <h2>1. Pemesanan &amp; Uang Muka (DP)</h2>
+        <p>Jadwal dianggap terikat secara resmi setelah klien melakukan pembayaran Down Payment (DP) minimal 30% dari total kesepakatan penawaran.</p>
+        <h2>2. Penambahan atau Pengurangan Peserta</h2>
+        <p>Konfirmasi jumlah peserta final wajib diinformasikan maksimal H-5 sebelum tanggal pelaksanaan untuk keperluan logistik konsumsi dan perlengkapan keselamatan.</p>
+        <h2>3. Penjadwalan Ulang (*Reschedule*) &amp; Force Majeure</h2>
+        <p>Perubahan jadwal dapat diajukan maksimal H-14 tanpa biaya tambahan (menyesuaikan ketersediaan venue). Kondisi darurat alam (*force majeure*) akan diselesaikan secara musyawarah untuk penjadwalan ulang.</p>
+        <h2>4. Keselamatan &amp; Kondisi Kesehatan</h2>
+        <p>Peserta wajib mematuhi arahan fasilitator dan menggunakan alat keselamatan yang disediakan, serta menginformasikan riwayat kesehatan tertentu (seperti asma berat, penyakit jantung, atau kehamilan) sebelum kegiatan berlangsung.</p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,447 @@
+---
+import { Image } from 'astro:assets';
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PackageCard from '../components/PackageCard.astro';
+import BlogCard from '../components/BlogCard.astro';
+import CtaBanner from '../components/CtaBanner.astro';
+import { CLIENT_LOGOS, TESTIMONIALS, getWhatsAppUrl } from '../data/site';
+
+import heroOutbound from '../assets/images/hero-outbound.jpg';
+import corporateImg from '../assets/images/corporate-teambuilding.jpg';
+import eduImg from '../assets/images/edu-outbound-sekolah.jpg';
+import raftingImg from '../assets/images/rafting-kasembon.jpg';
+import gatheringImg from '../assets/images/camping-gathering.jpg';
+
+const allPaket = await getCollection('paket');
+const featuredPaket = allPaket.filter((p) => p.data.featured).slice(0, 3);
+
+const allPosts = await getCollection('blog');
+const latestPosts = allPosts
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
+  .slice(0, 3);
+
+const waHeroUrl = getWhatsAppUrl('Halo Outbound Malang, saya ingin konsultasi paket outbound untuk grup kami.');
+---
+
+<BaseLayout>
+  <!-- 1. HERO SECTION (Gambar di Sebelah Kiri pada Desktop, Proporsional & Lega di Mobile) -->
+  <section class="relative overflow-hidden bg-astro-grid bg-slate-50/70 pt-8 pb-14 sm:pt-12 sm:pb-16 lg:py-24">
+    <div class="mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 items-center gap-8 sm:gap-10 lg:grid-cols-12 lg:gap-12">
+        <!-- KIRI: Hero Visual Showcase -->
+        <div class="lg:col-span-6">
+          <div class="relative mx-auto max-w-xl lg:max-w-none">
+            <div class="overflow-hidden rounded-3xl border border-slate-200/80 bg-white p-2 shadow-2xl shadow-forest-950/10 sm:p-2.5">
+              <div class="relative aspect-[16/11] overflow-hidden rounded-2xl bg-slate-100 sm:aspect-[16/10]">
+                <Image
+                  src={heroOutbound}
+                  alt="Kegiatan Outbound Team Building di Hutan Pinus Batu Malang"
+                  width={960}
+                  height={600}
+                  loading="eager"
+                  fetchpriority="high"
+                  class="h-full w-full object-cover"
+                />
+                <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-slate-950/35 via-transparent to-transparent"></div>
+                <div class="absolute bottom-3.5 left-3.5 right-3.5 flex flex-wrap items-center justify-between gap-2 sm:bottom-4 sm:left-4 sm:right-4">
+                  <span class="inline-flex items-center gap-1.5 rounded-full bg-white/95 px-3 py-1.5 text-xs font-semibold text-forest-900 shadow-sm backdrop-blur-xs">
+                    <span class="h-2 w-2 rounded-full bg-forest-600"></span>
+                    Tersertifikasi BNSP &amp; Safety First
+                  </span>
+                  <span class="rounded-full bg-slate-900/85 px-3 py-1.5 text-xs font-medium text-white backdrop-blur-xs">
+                    Coban Rondo &bull; Batu &bull; Kasembon
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Accent metric card under/corner on larger screens without overlapping mobile text -->
+            <div class="mt-4 grid grid-cols-3 gap-3 sm:gap-4 lg:mt-5">
+              <div class="rounded-2xl border border-slate-200/90 bg-white px-3.5 py-3 text-center shadow-xs sm:px-4">
+                <div class="font-display text-lg font-extrabold text-forest-900 sm:text-xl">350+</div>
+                <div class="mt-0.5 text-[11px] font-medium text-slate-500 sm:text-xs">Klien Instansi</div>
+              </div>
+              <div class="rounded-2xl border border-slate-200/90 bg-white px-3.5 py-3 text-center shadow-xs sm:px-4">
+                <div class="font-display text-lg font-extrabold text-forest-900 sm:text-xl">4.9/5</div>
+                <div class="mt-0.5 text-[11px] font-medium text-slate-500 sm:text-xs">Rating Peserta</div>
+              </div>
+              <div class="rounded-2xl border border-slate-200/90 bg-white px-3.5 py-3 text-center shadow-xs sm:px-4">
+                <div class="font-display text-lg font-extrabold text-adventure-600 sm:text-xl">100%</div>
+                <div class="mt-0.5 text-[11px] font-medium text-slate-500 sm:text-xs">Harga Transparan</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- KANAN: Headline, Value Proposition & CTA -->
+        <div class="lg:col-span-6 space-y-5 sm:space-y-6">
+          <div class="inline-flex items-center gap-2 rounded-full border border-forest-200 bg-forest-50 px-3.5 py-1.5 text-xs font-semibold text-forest-900 sm:text-sm">
+            <span class="flex h-2 w-2 rounded-full bg-adventure-600"></span>
+            Provider Outbound &amp; Adventure #1 di Malang Raya
+          </div>
+
+          <h1 class="font-display text-[1.85rem] font-extrabold leading-[1.18] tracking-tight text-slate-900 sm:text-4xl lg:text-5xl">
+            Bangun Sinergi Tim &amp; Petualangan Seru di <span class="text-forest-900">Alam Malang Batu</span>
+          </h1>
+
+          <p class="max-w-xl text-base leading-relaxed text-slate-600 sm:text-lg">
+            Solusi terpadu untuk <strong>Corporate Team Building</strong>, <strong>LDKS Sekolah</strong>, <strong>Rafting Kasembon</strong>, dan <strong>Jeep Offroad Bromo</strong>. Dipandu fasilitator bersertifikat BNSP dengan konsep modern, aman, dan proposal transparan.
+          </p>
+
+          <div class="flex flex-col gap-3 pt-1 sm:flex-row sm:items-center sm:gap-4">
+            <a
+              href="/paket"
+              class="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-xl bg-adventure-600 px-6 py-3.5 text-base font-semibold text-white shadow-md shadow-adventure-600/20 transition-all hover:bg-adventure-700 hover:shadow-lg"
+            >
+              <span>Lihat Paket Outbound</span>
+              <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14" />
+                <path d="m12 5 7 7-7 7" />
+              </svg>
+            </a>
+
+            <a
+              href={waHeroUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-xl border border-forest-900/20 bg-white px-6 py-3.5 text-base font-semibold text-forest-900 shadow-xs transition-all hover:border-forest-900/40 hover:bg-forest-50"
+            >
+              <span>Tanya via WhatsApp</span>
+            </a>
+          </div>
+
+          <ul class="grid grid-cols-1 gap-2.5 pt-2 text-sm text-slate-600 sm:grid-cols-2 sm:gap-3">
+            <li class="flex items-center gap-2">
+              <svg class="h-4 w-4 shrink-0 text-forest-700" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              <span>Gratis survei lokasi &amp; desain rundown</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <svg class="h-4 w-4 shrink-0 text-forest-700" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              <span>Skema Plan B aula jika hujan</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <svg class="h-4 w-4 shrink-0 text-forest-700" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              <span>Peralatan high-rope berstandar UIAA</span>
+            </li>
+            <li class="flex items-center gap-2">
+              <svg class="h-4 w-4 shrink-0 text-forest-700" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              <span>Dokumentasi foto &amp; video H+1</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. SOCIAL PROOF / KLIEN -->
+  <section class="border-y border-slate-200/80 bg-white py-10 sm:py-12">
+    <div class="mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
+      <p class="text-center text-xs font-semibold uppercase tracking-widest text-slate-400">
+        Dipercaya oleh Perusahaan, Instansi &amp; Sekolah di Jawa Timur
+      </p>
+      <div class="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-6">
+        {CLIENT_LOGOS.map((client) => (
+          <div class="flex flex-col items-center justify-center rounded-2xl border border-slate-100 bg-slate-50/70 px-4 py-3.5 text-center">
+            <span class="font-display text-sm font-bold text-slate-800">{client.name}</span>
+            <span class="mt-0.5 text-[11px] font-medium text-slate-400">{client.sector}</span>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. KATEGORI LAYANAN UNGGULAN (Bento Grid) -->
+  <section class="bg-white py-14 sm:py-16 lg:py-24">
+    <div class="mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
+      <div class="flex flex-col justify-between gap-4 md:flex-row md:items-end">
+        <div class="max-w-2xl space-y-2.5">
+          <span class="text-xs font-bold uppercase tracking-wider text-adventure-600">Kategori Layanan</span>
+          <h2 class="font-display text-2xl font-extrabold text-slate-900 sm:text-3xl lg:text-4xl">
+            Program Outbound Dirancang Sesuai Tujuan Grup Anda
+          </h2>
+        </div>
+        <a
+          href="/paket"
+          class="inline-flex items-center gap-1.5 text-sm font-semibold text-forest-900 hover:text-adventure-600"
+        >
+          <span>Jelajahi Semua Paket</span>
+          <span aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
+
+      <!-- Bento Grid -->
+      <div class="mt-8 grid grid-cols-1 gap-5 sm:mt-10 sm:gap-6 md:grid-cols-12">
+        <!-- Bento Card 1: Corporate (Large) -->
+        <a
+          href="/paket/corporate"
+          class="group relative flex min-h-[260px] flex-col justify-end overflow-hidden rounded-3xl bg-slate-900 p-6 text-white shadow-sm sm:min-h-[320px] sm:p-8 md:col-span-7"
+        >
+          <Image
+            src={corporateImg}
+            alt="Corporate Team Building di Batu Malang"
+            width={800}
+            height={500}
+            class="absolute inset-0 h-full w-full object-cover opacity-75 transition-transform duration-500 group-hover:scale-105"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/35 to-transparent"></div>
+          <div class="relative z-10 max-w-lg space-y-2">
+            <span class="inline-block rounded-full bg-adventure-600 px-3 py-1 text-xs font-semibold text-white">
+              Paling Populer untuk HRD
+            </span>
+            <h3 class="font-display text-xl font-extrabold sm:text-2xl">Corporate &amp; Team Building</h3>
+            <p class="text-sm leading-relaxed text-slate-200">
+              Tingkatkan sinergi antar divisi, komunikasi, dan kepemimpinan melalui simulasi experiential learning yang seru.
+            </p>
+          </div>
+        </a>
+
+        <!-- Bento Card 2: Sekolah -->
+        <a
+          href="/paket/sekolah"
+          class="group relative flex min-h-[260px] flex-col justify-end overflow-hidden rounded-3xl bg-slate-900 p-6 text-white shadow-sm sm:min-h-[320px] sm:p-8 md:col-span-5"
+        >
+          <Image
+            src={eduImg}
+            alt="Edu-Outbound dan LDKS Sekolah di Coban Rondo"
+            width={700}
+            height={500}
+            class="absolute inset-0 h-full w-full object-cover opacity-75 transition-transform duration-500 group-hover:scale-105"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/35 to-transparent"></div>
+          <div class="relative z-10 space-y-2">
+            <span class="inline-block rounded-full bg-forest-700 px-3 py-1 text-xs font-semibold text-white">
+              SD / SMP / SMA / Kampus
+            </span>
+            <h3 class="font-display text-xl font-extrabold sm:text-2xl">Edu-Outbound &amp; LDKS</h3>
+            <p class="text-sm leading-relaxed text-slate-200">
+              Latihan kepemimpinan, karakter disiplin, dan flying fox aman dengan sistem safety ganda.
+            </p>
+          </div>
+        </a>
+
+        <!-- Bento Card 3: Adventure -->
+        <a
+          href="/paket/adventure"
+          class="group relative flex min-h-[250px] flex-col justify-end overflow-hidden rounded-3xl bg-slate-900 p-6 text-white shadow-sm sm:min-h-[290px] sm:p-8 md:col-span-5"
+        >
+          <Image
+            src={raftingImg}
+            alt="Rafting Kasembon dan Jeep Offroad Malang"
+            width={700}
+            height={500}
+            class="absolute inset-0 h-full w-full object-cover opacity-75 transition-transform duration-500 group-hover:scale-105"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/35 to-transparent"></div>
+          <div class="relative z-10 space-y-2">
+            <span class="inline-block rounded-full bg-white/20 px-3 py-1 text-xs font-semibold text-white backdrop-blur-xs">
+              Adrenalin &amp; Alam
+            </span>
+            <h3 class="font-display text-xl font-extrabold sm:text-2xl">Rafting, Offroad &amp; Paintball</h3>
+            <p class="text-sm leading-relaxed text-slate-200">
+              Arung jeram Kasembon, konvoi Jeep 4x4 Bromo-Batu, dan paintball war game hutan pinus.
+            </p>
+          </div>
+        </a>
+
+        <!-- Bento Card 4: Custom Gathering -->
+        <a
+          href="/paket/custom"
+          class="group relative flex min-h-[250px] flex-col justify-end overflow-hidden rounded-3xl bg-slate-900 p-6 text-white shadow-sm sm:min-h-[290px] sm:p-8 md:col-span-7"
+        >
+          <Image
+            src={gatheringImg}
+            alt="Custom Family dan Community Gathering di Batu"
+            width={800}
+            height={500}
+            class="absolute inset-0 h-full w-full object-cover opacity-75 transition-transform duration-500 group-hover:scale-105"
+          />
+          <div class="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/35 to-transparent"></div>
+          <div class="relative z-10 max-w-lg space-y-2">
+            <span class="inline-block rounded-full bg-white/20 px-3 py-1 text-xs font-semibold text-white backdrop-blur-xs">
+              Fleksibel Sesuai Budget
+            </span>
+            <h3 class="font-display text-xl font-extrabold sm:text-2xl">Custom Gathering &amp; Glamping</h3>
+            <p class="text-sm leading-relaxed text-slate-200">
+              Kombinasikan fun outbound, penginapan villa/glamping, BBQ malam keakraban, dan city tour Batu dalam satu paket.
+            </p>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. PAKET UNGGULAN TERLARIS -->
+  <section class="bg-slate-50 py-14 sm:py-16 lg:py-24">
+    <div class="mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
+      <div class="flex flex-col justify-between gap-4 md:flex-row md:items-end">
+        <div class="max-w-2xl space-y-2.5">
+          <span class="text-xs font-bold uppercase tracking-wider text-forest-700">Pilihan Favorit Klien</span>
+          <h2 class="font-display text-2xl font-extrabold text-slate-900 sm:text-3xl lg:text-4xl">
+            Paket Outbound Malang Terpopuler
+          </h2>
+          <p class="text-sm text-slate-600 sm:text-base">
+            Harga jujur dan transparan per peserta. Klik detail paket untuk melihat fasilitas, itinerary, dan estimasi biaya.
+          </p>
+        </div>
+        <a
+          href="/paket"
+          class="inline-flex shrink-0 items-center justify-center rounded-xl border border-slate-300 bg-white px-4 py-2.5 text-sm font-semibold text-slate-800 transition-colors hover:border-forest-900 hover:text-forest-900"
+        >
+          Lihat Semua ({allPaket.length} Paket)
+        </a>
+      </div>
+
+      <div class="mt-8 grid grid-cols-1 gap-6 sm:mt-10 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8">
+        {featuredPaket.map((paket) => (
+          <PackageCard paket={paket} />
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. KENAPA MEMILIH KAMI -->
+  <section class="bg-white py-14 sm:py-16 lg:py-24">
+    <div class="mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
+      <div class="mx-auto max-w-2xl text-center space-y-3">
+        <span class="text-xs font-bold uppercase tracking-wider text-adventure-600">Keunggulan Layanan</span>
+        <h2 class="font-display text-2xl font-extrabold text-slate-900 sm:text-3xl lg:text-4xl">
+          Kenapa Memilih Outbound Malang?
+        </h2>
+        <p class="text-sm leading-relaxed text-slate-600 sm:text-base">
+          Kami memastikan panitia bebas stres dengan manajemen acara yang rapi, peralatan aman, dan fasilitator profesional.
+        </p>
+      </div>
+
+      <div class="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="rounded-2xl border border-slate-200/80 bg-slate-50/60 p-6 transition-colors hover:border-forest-700/30 hover:bg-forest-50/40">
+          <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-forest-900 text-white">
+            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+              <path d="m9 12 2 2 4-4" />
+            </svg>
+          </div>
+          <h3 class="mt-4 font-display text-lg font-bold text-slate-900">Fasilitator Tersertifikasi</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-600">
+            Dipandu langsung oleh instruktur pemegang sertifikat kompetensi kepemanduan outbound BNSP yang komunikatif.
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200/80 bg-slate-50/60 p-6 transition-colors hover:border-forest-700/30 hover:bg-forest-50/40">
+          <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-adventure-600 text-white">
+            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10" />
+              <path d="m9 12 2 2 4-4" />
+            </svg>
+          </div>
+          <h3 class="mt-4 font-display text-lg font-bold text-slate-900">Keamanan Terjamin</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-600">
+            Perlengkapan high rope, pelampung rafting, dan Jeep 4x4 selalu melewati inspeksi keselamatan sebelum kegiatan.
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200/80 bg-slate-50/60 p-6 transition-colors hover:border-forest-700/30 hover:bg-forest-50/40">
+          <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-forest-900 text-white">
+            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+              <circle cx="12" cy="10" r="3" />
+            </svg>
+          </div>
+          <h3 class="mt-4 font-display text-lg font-bold text-slate-900">Lokasi Strategis</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-600">
+            Akses resmi ke venue favorit seperti Coban Rondo, Selecta, Pujon Kidul, Coban Talun, hingga Kasembon.
+          </p>
+        </div>
+
+        <div class="rounded-2xl border border-slate-200/80 bg-slate-50/60 p-6 transition-colors hover:border-forest-700/30 hover:bg-forest-50/40">
+          <div class="flex h-12 w-12 items-center justify-center rounded-xl bg-adventure-600 text-white">
+            <svg class="h-6 w-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect width="20" height="14" x="2" y="5" rx="2" />
+              <line x1="2" x2="22" y1="10" y2="10" />
+            </svg>
+          </div>
+          <h3 class="mt-4 font-display text-lg font-bold text-slate-900">Harga Transparan</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-600">
+            Rincian fasilitas Include &amp; Exclude ditulis jelas dalam penawaran resmi tanpa biaya tambahan mendadak.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. TESTIMONI KLIEN -->
+  <section class="bg-slate-50 py-14 sm:py-16 lg:py-24">
+    <div class="mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
+      <div class="mx-auto max-w-2xl text-center space-y-3">
+        <span class="text-xs font-bold uppercase tracking-wider text-forest-700">Ulasan Peserta</span>
+        <h2 class="font-display text-2xl font-extrabold text-slate-900 sm:text-3xl lg:text-4xl">
+          Kata Mereka yang Telah Beraktivitas Bersama Kami
+        </h2>
+      </div>
+
+      <div class="mt-10 grid grid-cols-1 gap-6 md:grid-cols-3 lg:gap-8">
+        {TESTIMONIALS.map((item) => (
+          <figure class="flex flex-col justify-between rounded-2xl border border-slate-200/90 bg-white p-6 shadow-xs sm:p-7">
+            <div>
+              <div class="flex items-center gap-1 text-adventure-500" aria-label="Rating 5 dari 5">
+                {[1, 2, 3, 4, 5].map(() => (
+                  <svg class="h-4 w-4 fill-current" viewBox="0 0 24 24">
+                    <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                  </svg>
+                ))}
+              </div>
+              <blockquote class="mt-4 text-sm leading-relaxed text-slate-700 sm:text-base">
+                &ldquo;{item.quote}&rdquo;
+              </blockquote>
+            </div>
+            <figcaption class="mt-6 border-t border-slate-100 pt-4">
+              <div class="font-display text-sm font-bold text-slate-900">{item.name}</div>
+              <div class="mt-0.5 text-xs text-slate-500">{item.role}</div>
+              <div class="mt-2 inline-block rounded-full bg-forest-50 px-2.5 py-0.5 text-[11px] font-semibold text-forest-900">
+                {item.program}
+              </div>
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. BLOG & TIPS TERBARU -->
+  <section class="bg-white py-14 sm:py-16 lg:py-24">
+    <div class="mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
+      <div class="flex flex-col justify-between gap-4 md:flex-row md:items-end">
+        <div class="max-w-2xl space-y-2.5">
+          <span class="text-xs font-bold uppercase tracking-wider text-adventure-600">Blog &amp; Panduan</span>
+          <h2 class="font-display text-2xl font-extrabold text-slate-900 sm:text-3xl lg:text-4xl">
+            Inspirasi Kegiatan &amp; Tips Outbound Malang
+          </h2>
+        </div>
+        <a
+          href="/blog"
+          class="inline-flex shrink-0 items-center gap-1.5 text-sm font-semibold text-forest-900 hover:text-adventure-600"
+        >
+          <span>Semua Artikel</span>
+          <span aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
+
+      <div class="mt-8 grid grid-cols-1 gap-6 sm:mt-10 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8">
+        {latestPosts.map((post) => (
+          <BlogCard post={post} />
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. CTA PENUTUP -->
+  <CtaBanner />
+</BaseLayout>

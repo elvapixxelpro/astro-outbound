@@ -1,0 +1,334 @@
+---
+import { Image } from 'astro:assets';
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import BlogCard from '../../components/BlogCard.astro';
+import { getWhatsAppUrl, SITE } from '../../data/site';
+
+export async function getStaticPaths() {
+  const posts = await getCollection('blog');
+  return posts.map((post) => ({
+    params: { slug: post.id },
+    props: { post },
+  }));
+}
+
+const { post } = Astro.props;
+const { Content, headings } = await render(post);
+const { data, id } = post;
+
+const tocHeadings = headings.filter((h) => h.depth >= 2 && h.depth <= 3);
+
+const allPosts = await getCollection('blog');
+const relatedPosts = allPosts
+  .filter((p) => p.id !== id)
+  .sort((a, b) => (a.data.category === data.category ? -1 : 1))
+  .slice(0, 3);
+
+const formattedDate = data.pubDate.toLocaleDateString('id-ID', {
+  day: 'numeric',
+  month: 'long',
+  year: 'numeric',
+});
+
+const waArticleUrl = getWhatsAppUrl(
+  `Halo tim Outbound Malang, saya baru membaca artikel "${data.title}" dan ingin berkonsultasi mengenai rencana acara kami.`
+);
+
+const faqs =
+  data.faqs && data.faqs.length > 0
+    ? data.faqs
+    : [
+        {
+          q: 'Bagaimana cara mengonsultasikan rencana outbound sesuai topik artikel ini?',
+          a: 'Anda dapat langsung menghubungi tim Outbound Malang melalui WhatsApp atau mengisi formulir penawaran untuk mendapatkan rekomendasi lokasi dan rundown yang paling sesuai.',
+        },
+        {
+          q: 'Apakah tersedia paket custom untuk perusahaan maupun sekolah?',
+          a: 'Ya, seluruh program outbound kami dapat disesuaikan dengan jumlah peserta, tujuan kegiatan, serta anggaran rombongan Anda.',
+        },
+      ];
+
+const articleSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'BlogPosting',
+  headline: data.title,
+  description: data.description,
+  datePublished: data.pubDate.toISOString(),
+  author: {
+    '@type': 'Person',
+    name: data.author,
+  },
+  publisher: {
+    '@type': 'Organization',
+    name: SITE.name,
+    url: SITE.url,
+  },
+};
+---
+
+<BaseLayout
+  title={`${data.title} | Blog Outbound Malang`}
+  description={data.description}
+  schema={articleSchema}
+>
+  <section class="bg-white py-8 sm:py-12 lg:py-16">
+    <div class="mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
+      <Breadcrumbs
+        items={[
+          { label: 'Beranda', href: '/' },
+          { label: 'Blog & Tips', href: '/blog' },
+          { label: data.title },
+        ]}
+      />
+
+      <div class="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-12">
+        <!-- KIRI: Konten Artikel Utama -->
+        <article class="lg:col-span-8">
+          <!-- Header Artikel -->
+          <header class="space-y-4 sm:space-y-5">
+            <div class="flex flex-wrap items-center gap-2.5">
+              <span class="rounded-full bg-forest-100 px-3 py-1 text-xs font-semibold text-forest-900">
+                {data.category}
+              </span>
+              <span class="text-xs font-medium text-slate-500 sm:text-sm">
+                {data.readingTime}
+              </span>
+            </div>
+
+            <h1 class="font-display text-2xl font-extrabold leading-tight text-slate-900 sm:text-4xl lg:text-[2.5rem]">
+              {data.title}
+            </h1>
+
+            <p class="text-base leading-relaxed text-slate-600 sm:text-lg">
+              {data.description}
+            </p>
+
+            <div class="flex flex-wrap items-center justify-between gap-4 border-y border-slate-100 py-4">
+              <div class="flex items-center gap-3">
+                <div class="flex h-10 w-10 items-center justify-center rounded-full bg-forest-900 font-display text-sm font-bold text-white">
+                  {data.author.charAt(0)}
+                </div>
+                <div>
+                  <div class="text-sm font-bold text-slate-900">{data.author}</div>
+                  <div class="text-xs text-slate-500">{data.authorRole}</div>
+                </div>
+              </div>
+              <time datetime={data.pubDate.toISOString()} class="text-xs font-medium text-slate-500 sm:text-sm">
+                Diterbitkan {formattedDate}
+              </time>
+            </div>
+          </header>
+
+          <!-- Cover Image -->
+          <div class="mt-6 overflow-hidden rounded-3xl border border-slate-200 bg-slate-100 shadow-sm sm:mt-8">
+            <Image
+              src={data.coverImage}
+              alt={data.title}
+              width={960}
+              height={540}
+              loading="eager"
+              class="aspect-[16/9] w-full object-cover"
+            />
+          </div>
+
+          <!-- Konten Artikel -->
+          <div
+            class="prose prose-slate mt-8 max-w-none prose-headings:scroll-mt-24 prose-headings:font-display prose-headings:font-bold prose-headings:text-slate-900 prose-h2:mt-8 prose-h2:text-2xl prose-p:leading-relaxed prose-li:leading-relaxed prose-a:text-forest-700 prose-a:no-underline hover:prose-a:underline sm:prose-lg sm:mt-10"
+          >
+            <Content />
+          </div>
+
+          <!-- Tags -->
+          {data.tags.length > 0 && (
+            <div class="mt-10 flex flex-wrap items-center gap-2 border-t border-slate-200 pt-6">
+              <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Topik:</span>
+              {data.tags.map((tag) => (
+                <span class="rounded-lg bg-slate-100 px-3 py-1.5 text-xs font-medium text-slate-700">
+                  #{tag}
+                </span>
+              ))}
+            </div>
+          )}
+
+          <!-- FAQ (Sebelum Bio Penulis & Artikel Terkait) -->
+          <section class="mt-10 rounded-3xl border border-slate-200 bg-slate-50/70 p-6 sm:p-8" aria-labelledby="artikel-faq-heading">
+            <div class="space-y-1.5">
+              <span class="text-xs font-bold uppercase tracking-wider text-adventure-600">FAQ Artikel</span>
+              <h2 id="artikel-faq-heading" class="font-display text-xl font-extrabold text-slate-900 sm:text-2xl">
+                Pertanyaan yang Sering Diajukan
+              </h2>
+            </div>
+
+            <div class="mt-5 space-y-3.5">
+              {faqs.map((item) => (
+                <div class="rounded-2xl border border-slate-200/90 bg-white p-4 sm:p-5">
+                  <h3 class="font-display text-sm font-bold text-slate-900 sm:text-base">{item.q}</h3>
+                  <p class="mt-1.5 text-sm leading-relaxed text-slate-600">{item.a}</p>
+                </div>
+              ))}
+            </div>
+          </section>
+
+          <!-- Bio Penulis (Sebelum Artikel Terkait) -->
+          <section class="mt-8 rounded-3xl border border-forest-200/80 bg-forest-50/50 p-6 sm:p-8" aria-labelledby="author-bio-heading">
+            <div class="flex flex-col gap-4 sm:flex-row sm:items-start sm:gap-5">
+              <div class="flex h-14 w-14 shrink-0 items-center justify-center rounded-2xl bg-forest-900 font-display text-xl font-extrabold text-white shadow-xs sm:h-16 sm:w-16">
+                {data.author.charAt(0)}
+              </div>
+              <div class="space-y-2">
+                <div class="flex flex-wrap items-center gap-2">
+                  <span class="text-xs font-bold uppercase tracking-wider text-forest-700">Bio Penulis</span>
+                </div>
+                <h2 id="author-bio-heading" class="font-display text-lg font-extrabold text-slate-900 sm:text-xl">
+                  {data.author}
+                </h2>
+                <div class="text-xs font-semibold text-adventure-600 sm:text-sm">{data.authorRole}</div>
+                <p class="text-sm leading-relaxed text-slate-600 sm:text-base">
+                  {data.authorBio}
+                </p>
+                <div class="pt-1">
+                  <a
+                    href="/tentang"
+                    class="inline-flex items-center gap-1.5 text-xs font-semibold text-forest-900 hover:text-adventure-600 sm:text-sm"
+                  >
+                    <span>Kenali Tim Fasilitator Kami</span>
+                    <span aria-hidden="true">&rarr;</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </section>
+        </article>
+
+        <!-- KANAN: Sidebar Daftar Isi (Bisa Dibuka/Tutup) & CTA -->
+        <aside class="lg:col-span-4">
+          <div class="space-y-6 lg:sticky lg:top-24">
+            <!-- Daftar Isi Collapsible -->
+            {tocHeadings.length > 0 && (
+              <div class="rounded-2xl border border-slate-200 bg-white p-5 shadow-xs sm:p-6">
+                <button
+                  id="toc-toggle"
+                  type="button"
+                  aria-expanded="true"
+                  aria-controls="toc-content"
+                  class="flex w-full items-center justify-between gap-3 text-left focus:outline-none"
+                >
+                  <div class="flex items-center gap-2.5">
+                    <span class="flex h-8 w-8 items-center justify-center rounded-lg bg-forest-50 text-forest-900">
+                      <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="8" x2="21" y1="6" y2="6" />
+                        <line x1="8" x2="21" y1="12" y2="12" />
+                        <line x1="8" x2="21" y1="18" y2="18" />
+                        <line x1="3" x2="3.01" y1="6" y2="6" />
+                        <line x1="3" x2="3.01" y1="12" y2="12" />
+                        <line x1="3" x2="3.01" y1="18" y2="18" />
+                      </svg>
+                    </span>
+                    <span class="font-display text-base font-bold text-slate-900">Daftar Isi</span>
+                  </div>
+                  <svg
+                    id="toc-chevron"
+                    class="h-5 w-5 shrink-0 text-slate-500 transition-transform duration-200 rotate-180"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                  >
+                    <path d="m6 9 6 6 6-6" />
+                  </svg>
+                </button>
+
+                <nav id="toc-content" aria-label="Daftar Isi Artikel" class="mt-4 border-t border-slate-100 pt-3.5">
+                  <ul class="space-y-2 text-sm">
+                    {tocHeadings.map((h) => (
+                      <li class:list={[h.depth === 3 ? 'pl-4' : '']}>
+                        <a
+                          href={`#${h.slug}`}
+                          class="block rounded-lg px-2.5 py-1.5 leading-snug text-slate-600 transition-colors hover:bg-forest-50 hover:text-forest-900"
+                        >
+                          {h.text}
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                </nav>
+              </div>
+            )}
+
+            <!-- CTA Sidebar -->
+            <div class="relative overflow-hidden rounded-3xl bg-forest-900 p-6 text-white shadow-lg sm:p-7">
+              <div class="pointer-events-none absolute -right-10 -top-10 h-36 w-36 rounded-full bg-forest-700/50 blur-2xl"></div>
+              <div class="relative space-y-4">
+                <span class="inline-block rounded-full bg-white/10 px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-forest-100 ring-1 ring-white/15">
+                  Konsultasi Gratis
+                </span>
+                <h2 class="font-display text-xl font-extrabold leading-snug text-white">
+                  Rencanakan Outbound di Malang &amp; Batu Bersama Kami
+                </h2>
+                <p class="text-sm leading-relaxed text-slate-200">
+                  Dapatkan rekomendasi lokasi terbaik, susunan acara (rundown), dan estimasi biaya resmi sesuai jumlah peserta Anda.
+                </p>
+
+                <div class="space-y-2.5 pt-1">
+                  <a
+                    href={waArticleUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="flex min-h-[46px] w-full items-center justify-center rounded-xl bg-adventure-600 px-5 py-3 text-sm font-semibold text-white shadow-md shadow-adventure-600/20 transition-colors hover:bg-adventure-500"
+                  >
+                    Tanya via WhatsApp
+                  </a>
+                  <a
+                    href="/paket"
+                    class="flex min-h-[46px] w-full items-center justify-center rounded-xl bg-white/10 px-5 py-3 text-sm font-semibold text-white ring-1 ring-white/25 transition-colors hover:bg-white/20"
+                  >
+                    Lihat Paket Outbound
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Artikel Terkait (Paling Bawah Setelah FAQ & Bio Penulis) -->
+  <section class="border-t border-slate-200 bg-slate-50 py-14 sm:py-16">
+    <div class="mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between gap-4">
+        <h2 class="font-display text-2xl font-extrabold text-slate-900 sm:text-3xl">
+          Artikel Terkait Lainnya
+        </h2>
+        <a href="/blog" class="text-sm font-semibold text-forest-900 hover:text-adventure-600">
+          Semua Artikel &rarr;
+        </a>
+      </div>
+
+      <div class="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8">
+        {relatedPosts.map((related) => (
+          <BlogCard post={related} />
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  document.addEventListener('astro:page-load', () => {
+    const toggleBtn = document.getElementById('toc-toggle');
+    const tocContent = document.getElementById('toc-content');
+    const tocChevron = document.getElementById('toc-chevron');
+
+    if (!toggleBtn || !tocContent) return;
+
+    toggleBtn.addEventListener('click', () => {
+      const isExpanded = toggleBtn.getAttribute('aria-expanded') === 'true';
+      toggleBtn.setAttribute('aria-expanded', String(!isExpanded));
+      tocContent.classList.toggle('hidden', isExpanded);
+      tocChevron?.classList.toggle('rotate-180', !isExpanded);
+    });
+  });
+</script>

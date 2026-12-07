@@ -1,0 +1,58 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import CtaBanner from '../components/CtaBanner.astro';
+
+const faqs = [
+  {
+    q: 'Berapa minimal peserta untuk memesan paket Outbound Malang?',
+    a: 'Minimal peserta bervariasi tergantung jenis kegiatan: Rafting Kasembon mulai 10 orang, Jeep Offroad mulai 12 orang, Paintball mulai 20 orang, Corporate Team Building mulai 30 orang, dan LDKS Sekolah mulai 40 siswa. Untuk grup di bawah kuota minimal tetap bisa kami layani dengan penyesuaian harga.',
+  },
+  {
+    q: 'Apakah bisa melakukan survei lokasi dan meeting teknis sebelum hari-H?',
+    a: 'Bisa dan gratis. Tim kami siap mendampingi panitia HRD, guru, atau koordinator komunitas untuk meninjau lapangan, aula, hingga mencicipi sampel menu di lokasi pilihan.',
+  },
+  {
+    q: 'Bagaimana jika saat kegiatan berlangsung turun hujan?',
+    a: 'Setiap venue mitra kami di Batu dan Malang telah dilengkapi area cadangan berupa pendopo atau aula semi-indoor (Plan B) sehingga program tetap berjalan lancar dan seru tanpa membatalkan acara.',
+  },
+  {
+    q: 'Apakah panitia mendapatkan dokumen penawaran resmi (PDF) dan kwitansi/invoice?',
+    a: 'Ya, kami menyediakan surat penawaran resmi (PDF) lengkap dengan rincian RAB, susunan acara, serta invoice/faktur resmi perusahaan atau sekolah.',
+  },
+  {
+    q: 'Berapa DP (Down Payment) untuk mengunci jadwal kegiatan?',
+    a: 'Booking tanggal dikonfirmasi dengan DP sebesar 30% dari total estimasi nilai paket, dan pelunasan dilakukan paling lambat H-3 atau sesuai kesepakatan kontrak instansi.',
+  },
+];
+---
+
+<BaseLayout
+  title="FAQ — Pertanyaan yang Sering Diajukan | Outbound Malang"
+  description="Jawaban lengkap seputar minimal peserta, skema cuaca hujan, prosedur booking, DP, dan keamanan kegiatan Outbound Malang."
+>
+  <section class="border-b border-slate-200 bg-slate-50/70 py-10 sm:py-14">
+    <div class="mx-auto max-w-4xl px-5 sm:px-6 lg:px-8">
+      <Breadcrumbs items={[{ label: 'Beranda', href: '/' }, { label: 'FAQ' }]} />
+      <h1 class="font-display text-3xl font-extrabold text-slate-900 sm:text-4xl">
+        Pertanyaan yang Sering Diajukan (FAQ)
+      </h1>
+      <p class="mt-3 text-base text-slate-600">
+        Informasi lengkap mengenai prosedur pemesanan, fasilitas, dan standar pelaksanaan kegiatan kami.
+      </p>
+    </div>
+  </section>
+
+  <section class="bg-white py-12 sm:py-16">
+    <div class="mx-auto max-w-4xl px-5 sm:px-6 lg:px-8 space-y-4">
+      {faqs.map((item) => (
+        <div class="rounded-2xl border border-slate-200 bg-white p-5 sm:p-6 shadow-2xs">
+          <h2 class="font-display text-base font-bold text-slate-900 sm:text-lg">{item.q}</h2>
+          <p class="mt-2.5 text-sm leading-relaxed text-slate-600 sm:text-base">{item.a}</p>
+        </div>
+      ))}
+    </div>
+  </section>
+
+  <CtaBanner />
+</BaseLayout>

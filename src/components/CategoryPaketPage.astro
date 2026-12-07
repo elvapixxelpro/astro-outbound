@@ -1,0 +1,91 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from './Breadcrumbs.astro';
+import PackageCard from './PackageCard.astro';
+import CtaBanner from './CtaBanner.astro';
+import { PAKET_SUBMENU } from '../data/site';
+
+interface Props {
+  category: 'corporate' | 'sekolah' | 'adventure' | 'custom';
+  title: string;
+  subtitle: string;
+  seoTitle: string;
+  seoDesc: string;
+  highlights: string[];
+}
+
+const { category, title, subtitle, seoTitle, seoDesc, highlights } = Astro.props;
+
+const allPaket = await getCollection('paket');
+const categoryPaket = allPaket.filter((p) => p.data.category === category);
+const otherCategories = PAKET_SUBMENU.filter((c) => !c.href.endsWith('/' + category));
+---
+
+<BaseLayout title={seoTitle} description={seoDesc}>
+  <section class="border-b border-slate-200 bg-astro-grid bg-slate-50/70 py-10 sm:py-14 lg:py-16">
+    <div class="mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
+      <Breadcrumbs
+        items={[
+          { label: 'Beranda', href: '/' },
+          { label: 'Paket Outbound', href: '/paket' },
+          { label: title },
+        ]}
+      />
+      <div class="max-w-3xl space-y-4">
+        <span class="inline-block rounded-full bg-forest-100 px-3 py-1 text-xs font-semibold text-forest-900">
+          Kategori Spesialis
+        </span>
+        <h1 class="font-display text-3xl font-extrabold text-slate-900 sm:text-4xl lg:text-5xl">
+          {title}
+        </h1>
+        <p class="text-base leading-relaxed text-slate-600 sm:text-lg">
+          {subtitle}
+        </p>
+
+        <ul class="flex flex-wrap gap-2.5 pt-1">
+          {highlights.map((item) => (
+            <li class="inline-flex items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3.5 py-2 text-xs font-medium text-slate-700 sm:text-sm">
+              <svg class="h-4 w-4 text-forest-700" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="20 6 9 17 4 12" />
+              </svg>
+              <span>{item}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-white py-12 sm:py-16">
+    <div class="mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8">
+        {categoryPaket.map((paket) => (
+          <PackageCard paket={paket} />
+        ))}
+      </div>
+
+      <!-- Other Categories -->
+      <div class="mt-16 border-t border-slate-200 pt-12">
+        <h2 class="font-display text-xl font-bold text-slate-900 sm:text-2xl">
+          Jelajahi Kategori Outbound Lainnya
+        </h2>
+        <div class="mt-6 grid grid-cols-1 gap-4 sm:grid-cols-3">
+          {otherCategories.map((cat) => (
+            <a
+              href={cat.href}
+              class="group rounded-2xl border border-slate-200 bg-slate-50/60 p-5 transition-all hover:border-forest-700/40 hover:bg-white hover:shadow-md"
+            >
+              <h3 class="font-display text-base font-bold text-slate-900 group-hover:text-forest-900">
+                {cat.title}
+              </h3>
+              <p class="mt-1.5 text-sm leading-relaxed text-slate-600">{cat.desc}</p>
+            </a>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <CtaBanner />
+</BaseLayout>

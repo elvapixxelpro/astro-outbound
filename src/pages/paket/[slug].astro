@@ -1,0 +1,347 @@
+---
+import { Image } from 'astro:assets';
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import PackageCard from '../../components/PackageCard.astro';
+import { formatRupiah, getWhatsAppUrl, SITE } from '../../data/site';
+
+export async function getStaticPaths() {
+  const paketEntries = await getCollection('paket');
+  return paketEntries.map((entry) => ({
+    params: { slug: entry.id },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const { Content } = await render(entry);
+const { data, id } = entry;
+
+const allPaket = await getCollection('paket');
+const relatedPaket = allPaket
+  .filter((item) => item.id !== id)
+  .sort((a, b) => (a.data.category === data.category ? -1 : 1))
+  .slice(0, 3);
+
+const gallery = data.galleryImages.length > 0 ? data.galleryImages : [data.coverImage];
+
+const waBookingUrl = getWhatsAppUrl(
+  `Halo admin Outbound Malang, saya tertarik untuk memesan paket "${data.title}" (${formatRupiah(data.price)} ${data.priceUnit}). Mohon informasi ketersediaan jadwal dan proposal penawarannya.`
+);
+
+const packageSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'TouristTrip',
+  name: data.title,
+  description: data.shortDesc,
+  provider: {
+    '@type': 'LocalBusiness',
+    name: SITE.name,
+    url: SITE.url,
+  },
+  offers: {
+    '@type': 'Offer',
+    price: data.price,
+    priceCurrency: 'IDR',
+    availability: 'https://schema.org/InStock',
+    url: `${SITE.url}/paket/${id}`,
+  },
+};
+---
+
+<BaseLayout
+  title={`${data.title} — Harga, Fasilitas & Itinerary | Outbound Malang`}
+  description={data.shortDesc}
+  schema={packageSchema}
+>
+  <section class="border-b border-slate-200 bg-slate-50/70 py-8 sm:py-12">
+    <div class="mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
+      <Breadcrumbs
+        items={[
+          { label: 'Beranda', href: '/' },
+          { label: 'Paket Outbound', href: '/paket' },
+          { label: data.categoryLabel, href: `/paket/${data.category}` },
+          { label: data.title },
+        ]}
+      />
+
+      <div class="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:gap-10">
+        <!-- Kiri: Galeri Foto & Konten Detail -->
+        <div class="lg:col-span-7 xl:col-span-8 space-y-8">
+          <!-- Title Header (Mobile + Desktop) -->
+          <div class="space-y-3">
+            <div class="flex flex-wrap items-center gap-2">
+              <span class="rounded-full bg-forest-100 px-3 py-1 text-xs font-semibold text-forest-900">
+                {data.categoryLabel}
+              </span>
+              {data.badge && (
+                <span class="rounded-full bg-adventure-600 px-3 py-1 text-xs font-semibold text-white">
+                  {data.badge}
+                </span>
+              )}
+            </div>
+            <h1 class="font-display text-2xl font-extrabold leading-tight text-slate-900 sm:text-4xl">
+              {data.title}
+            </h1>
+            <p class="text-base leading-relaxed text-slate-600">
+              {data.shortDesc}
+            </p>
+          </div>
+
+          <!-- Galeri Foto Kegiatan -->
+          <div class="space-y-3">
+            <div class="relative aspect-[16/10] overflow-hidden rounded-3xl border border-slate-200 bg-slate-100 shadow-sm">
+              {gallery.map((img, idx) => (
+                <div
+                  class:list={['paket-main-slide h-full w-full', idx === 0 ? 'block' : 'hidden']}
+                  data-slide-index={idx}
+                >
+                  <Image
+                    src={img}
+                    alt={`${data.title} - Dokumentasi ${idx + 1}`}
+                    width={960}
+                    height={600}
+                    class="h-full w-full object-cover"
+                  />
+                </div>
+              ))}
+            </div>
+
+            {gallery.length > 1 && (
+              <div class="grid grid-cols-3 gap-3 sm:gap-4">
+                {gallery.map((img, idx) => (
+                  <button
+                    type="button"
+                    data-thumb-index={idx}
+                    class:list={[
+                      'paket-thumb-btn relative aspect-[16/10] overflow-hidden rounded-xl border-2 transition-all focus:outline-none',
+                      idx === 0
+                        ? 'border-adventure-600 ring-2 ring-adventure-600/20'
+                        : 'border-transparent opacity-75 hover:opacity-100',
+                    ]}
+                    aria-label={`Lihat foto ${idx + 1}`}
+                  >
+                    <Image
+                      src={img}
+                      alt={`${data.title} thumbnail ${idx + 1}`}
+                      width={320}
+                      height={200}
+                      class="h-full w-full object-cover"
+                    />
+                  </button>
+                ))}
+              </div>
+            )}
+          </div>
+
+          <!-- Ringkasan Info Cepat (Mobile & Tablet friendly) -->
+          <div class="grid grid-cols-1 gap-3.5 rounded-2xl border border-slate-200 bg-white p-5 sm:grid-cols-3 sm:gap-4 sm:p-6">
+            <div class="space-y-1">
+              <div class="text-xs font-semibold uppercase tracking-wider text-slate-400">Durasi Kegiatan</div>
+              <div class="font-display text-sm font-bold text-slate-900 sm:text-base">{data.duration}</div>
+            </div>
+            <div class="space-y-1 border-t border-slate-100 pt-3 sm:border-l sm:border-t-0 sm:pl-4 sm:pt-0">
+              <div class="text-xs font-semibold uppercase tracking-wider text-slate-400">Minimal Peserta</div>
+              <div class="font-display text-sm font-bold text-slate-900 sm:text-base">{data.minParticipants} Orang</div>
+            </div>
+            <div class="space-y-1 border-t border-slate-100 pt-3 sm:border-l sm:border-t-0 sm:pl-4 sm:pt-0">
+              <div class="text-xs font-semibold uppercase tracking-wider text-slate-400">Lokasi Pilihan</div>
+              <div class="font-display text-sm font-bold text-slate-900 sm:text-base">{data.location}</div>
+            </div>
+          </div>
+
+          <!-- Deskripsi Program -->
+          <div class="rounded-2xl border border-slate-200 bg-white p-5 sm:p-8">
+            <h2 class="font-display text-xl font-bold text-slate-900 sm:text-2xl">Tentang Program Ini</h2>
+            <div class="prose prose-slate mt-4 max-w-none prose-p:leading-relaxed prose-strong:text-slate-900">
+              <Content />
+            </div>
+          </div>
+
+          <!-- Include & Exclude -->
+          <div class="grid grid-cols-1 gap-6 md:grid-cols-2">
+            <div class="rounded-2xl border border-forest-200 bg-forest-50/50 p-5 sm:p-6">
+              <h2 class="flex items-center gap-2 font-display text-lg font-bold text-forest-900">
+                <span class="flex h-7 w-7 items-center justify-center rounded-lg bg-forest-700 text-white text-sm">✓</span>
+                <span>Fasilitas Termasuk (Include)</span>
+              </h2>
+              <ul class="mt-4 space-y-3 text-sm leading-relaxed text-slate-700">
+                {data.includes.map((item) => (
+                  <li class="flex items-start gap-2.5">
+                    <svg class="mt-0.5 h-4 w-4 shrink-0 text-forest-700" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                      <polyline points="20 6 9 17 4 12" />
+                    </svg>
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div class="rounded-2xl border border-slate-200 bg-white p-5 sm:p-6">
+              <h2 class="flex items-center gap-2 font-display text-lg font-bold text-slate-900">
+                <span class="flex h-7 w-7 items-center justify-center rounded-lg bg-slate-200 text-slate-700 text-sm">&times;</span>
+                <span>Belum Termasuk (Exclude)</span>
+              </h2>
+              <ul class="mt-4 space-y-3 text-sm leading-relaxed text-slate-600">
+                {data.excludes.map((item) => (
+                  <li class="flex items-start gap-2.5">
+                    <svg class="mt-0.5 h-4 w-4 shrink-0 text-slate-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <line x1="18" y1="6" x2="6" y2="18" />
+                      <line x1="6" y1="6" x2="18" y2="18" />
+                    </svg>
+                    <span>{item}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+
+          <!-- Contoh Itinerary -->
+          <div class="rounded-2xl border border-slate-200 bg-white p-5 sm:p-8">
+            <div class="flex flex-col justify-between gap-2 sm:flex-row sm:items-center">
+              <h2 class="font-display text-xl font-bold text-slate-900 sm:text-2xl">Contoh Susunan Acara (Itinerary)</h2>
+              <span class="text-xs font-medium text-slate-500">*Jadwal fleksibel menyesuaikan rombongan</span>
+            </div>
+
+            <div class="mt-6 space-y-5">
+              {data.itinerary.map((step, idx) => (
+                <div class="relative flex gap-4 sm:gap-5">
+                  <div class="flex flex-col items-center">
+                    <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-forest-900 text-xs font-bold text-white">
+                      {idx + 1}
+                    </span>
+                    {idx < data.itinerary.length - 1 && (
+                      <div class="mt-2 h-full w-px bg-slate-200"></div>
+                    )}
+                  </div>
+                  <div class="pb-2 space-y-1">
+                    <span class="inline-block rounded-md bg-adventure-50 px-2.5 py-0.5 text-xs font-bold text-adventure-700">
+                      {step.time}
+                    </span>
+                    <h3 class="font-display text-base font-bold text-slate-900">{step.activity}</h3>
+                    <p class="text-sm leading-relaxed text-slate-600">{step.detail}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+
+          <!-- FAQ Paket -->
+          {data.faqs.length > 0 && (
+            <div class="rounded-2xl border border-slate-200 bg-white p-5 sm:p-8">
+              <h2 class="font-display text-xl font-bold text-slate-900 sm:text-2xl">Pertanyaan Umum Paket Ini</h2>
+              <div class="mt-5 space-y-4">
+                {data.faqs.map((faq) => (
+                  <div class="rounded-xl border border-slate-100 bg-slate-50/70 p-4 sm:p-5">
+                    <h3 class="font-display text-sm font-bold text-slate-900 sm:text-base">{faq.q}</h3>
+                    <p class="mt-1.5 text-sm leading-relaxed text-slate-600">{faq.a}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+        </div>
+
+        <!-- Kanan: Sticky Booking Card -->
+        <aside class="lg:col-span-5 xl:col-span-4">
+          <div class="sticky top-24 space-y-6">
+            <div class="rounded-3xl border border-slate-200 bg-white p-6 shadow-xl shadow-slate-900/5 sm:p-7">
+              <div class="text-xs font-semibold uppercase tracking-wider text-slate-400">Investasi Mulai Dari</div>
+              <div class="mt-1 flex items-baseline gap-1.5">
+                <span class="font-display text-3xl font-extrabold text-forest-900 sm:text-4xl">
+                  {formatRupiah(data.price)}
+                </span>
+                <span class="text-sm font-medium text-slate-500">{data.priceUnit}</span>
+              </div>
+              <p class="mt-2 text-xs leading-relaxed text-slate-500">
+                Harga menyesuaikan jumlah peserta &amp; pilihan lokasi. Tersedia harga khusus untuk rombongan &gt; 100 orang.
+              </p>
+
+              <div class="my-6 space-y-3 border-y border-slate-100 py-5 text-sm">
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-slate-500">Durasi</span>
+                  <span class="font-semibold text-slate-900 text-right">{data.duration}</span>
+                </div>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-slate-500">Min. Peserta</span>
+                  <span class="font-semibold text-slate-900">{data.minParticipants} Orang</span>
+                </div>
+                <div class="flex items-center justify-between gap-2">
+                  <span class="text-slate-500">Fasilitator</span>
+                  <span class="font-semibold text-forest-700">Tersertifikasi BNSP</span>
+                </div>
+              </div>
+
+              <div class="space-y-3">
+                <a
+                  href={waBookingUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="flex min-h-[50px] w-full items-center justify-center gap-2 rounded-xl bg-adventure-600 px-5 py-3.5 text-center text-sm font-semibold text-white shadow-md shadow-adventure-600/20 transition-all hover:bg-adventure-700 sm:text-base"
+                >
+                  <span>Pesan Paket Ini via WhatsApp</span>
+                </a>
+                <a
+                  href={`/kontak?paket=${encodeURIComponent(data.title)}`}
+                  class="flex min-h-[48px] w-full items-center justify-center rounded-xl border border-slate-300 bg-white px-5 py-3 text-sm font-semibold text-slate-800 transition-colors hover:border-forest-900 hover:bg-forest-50 hover:text-forest-900"
+                >
+                  Minta Proposal PDF Resmi
+                </a>
+              </div>
+
+              <div class="mt-5 rounded-xl bg-forest-50 p-3.5 text-xs leading-relaxed text-forest-900">
+                <strong>Gratis Survei Lokasi &amp; Konsultasi Rundown:</strong> Tim kami siap mendampingi survei awal di Batu/Malang sebelum hari pelaksanaan.
+              </div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- Paket Terkait -->
+  <section class="bg-white py-14 sm:py-16">
+    <div class="mx-auto max-w-7xl px-5 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between gap-4">
+        <h2 class="font-display text-2xl font-extrabold text-slate-900 sm:text-3xl">
+          Paket Outbound Lainnya
+        </h2>
+        <a href="/paket" class="text-sm font-semibold text-forest-900 hover:text-adventure-600">
+          Lihat Semua &rarr;
+        </a>
+      </div>
+      <div class="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 lg:gap-8">
+        {relatedPaket.map((item) => (
+          <PackageCard paket={item} />
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+
+<script>
+  document.addEventListener('astro:page-load', () => {
+    const slides = document.querySelectorAll<HTMLElement>('.paket-main-slide');
+    const thumbs = document.querySelectorAll<HTMLButtonElement>('.paket-thumb-btn');
+    if (!slides.length || !thumbs.length) return;
+
+    thumbs.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const idx = btn.dataset.thumbIndex;
+        slides.forEach((slide) => {
+          slide.classList.toggle('hidden', slide.dataset.slideIndex !== idx);
+          slide.classList.toggle('block', slide.dataset.slideIndex === idx);
+        });
+        thumbs.forEach((t) => {
+          const active = t.dataset.thumbIndex === idx;
+          t.classList.toggle('border-adventure-600', active);
+          t.classList.toggle('ring-2', active);
+          t.classList.toggle('ring-adventure-600/20', active);
+          t.classList.toggle('border-transparent', !active);
+          t.classList.toggle('opacity-75', !active);
+        });
+      });
+    });
+  });
+</script>

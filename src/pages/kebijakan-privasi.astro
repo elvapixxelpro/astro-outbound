@@ -1,0 +1,24 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+---
+
+<BaseLayout
+  title="Kebijakan Privasi | Outbound Malang"
+  description="Kebijakan privasi dan perlindungan data peserta serta instansi yang menggunakan layanan Outbound Malang."
+>
+  <section class="bg-white py-10 sm:py-14">
+    <div class="mx-auto max-w-4xl px-5 sm:px-6 lg:px-8">
+      <Breadcrumbs items={[{ label: 'Beranda', href: '/' }, { label: 'Kebijakan Privasi' }]} />
+      <h1 class="font-display text-3xl font-extrabold text-slate-900 sm:text-4xl">Kebijakan Privasi</h1>
+      <div class="prose prose-slate mt-6 max-w-none">
+        <h2>1. Pengumpulan Informasi</h2>
+        <p>Kami hanya mengumpulkan data yang diperlukan untuk penyusunan proposal, reservasi lokasi, asuransi kegiatan, dan komunikasi acara—seperti nama penanggung jawab, nama instansi, nomor kontak WhatsApp, serta daftar peserta.</p>
+        <h2>2. Penggunaan Data</h2>
+        <p>Data yang Anda kirimkan melalui formulir kontak atau WhatsApp digunakan secara eksklusif untuk keperluan administrasi kegiatan Outbound Malang dan tidak pernah dijual atau dibagikan kepada pihak ketiga di luar mitra resmi lokasi/asuransi kegiatan.</p>
+        <h2>3. Dokumentasi Foto &amp; Video</h2>
+        <p>Jika instansi Anda memiliki kebijakan kerahasiaan internal agar dokumentasi acara tidak dipublikasikan di portofolio media sosial kami, silakan sampaikan kepada tim kami sebelum hari pelaksanaan.</p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
