@@ -43,20 +43,25 @@ const blog = defineCollection({
   schema: ({ image }) =>
     z.object({
       title: z.string(),
+      metaTitle: z.string().optional(),
       description: z.string(),
       pubDate: z.coerce.date(),
       updatedDate: z.coerce.date().optional(),
-      author: z.string().default('Tim Outbound Malang'),
-      authorRole: z.string().default('Fasilitator BNSP & Outdoor Specialist'),
+      author: z.string().default('Tim Redaksi Wisata dan Gathering'),
+      authorRole: z.string().default('Tim Konten & Riset Outbound Malang'),
+      reviewedBy: z.string().default('Fasilitator Outbound dan Praktisi Kegiatan Alam Terbuka'),
       authorBio: z
         .string()
         .default(
-          'Praktisi Experiential Learning dan fasilitator tersertifikasi BNSP di Outbound Malang yang berpengalaman merancang program team building, LDKS sekolah, dan wisata petualangan di Malang Raya & Kota Batu.'
+          'Tim Redaksi Wisata dan Gathering Outbound Malang menyusun panduan kegiatan luar ruang berbasis riset data pariwisata dan pengalaman lapangan bersama fasilitator bersertifikasi BNSP.'
         ),
+      sourceBasis: z.string().optional(),
+      schemaType: z.enum(['Article', 'ItemList', 'HowTo']).default('Article'),
       category: z.string(),
       tags: z.array(z.string()).default([]),
       readingTime: z.string(),
       coverImage: image(),
+      coverAlt: z.string().optional(),
       featured: z.boolean().default(false),
       faqs: z
         .array(

@@ -26,7 +26,8 @@ const relatedPosts = allPosts
   .sort((a, b) => (a.data.category === data.category ? -1 : 1))
   .slice(0, 3);
 
-const formattedDate = data.pubDate.toLocaleDateString('id-ID', {
+const displayDate = data.updatedDate ?? data.pubDate;
+const formattedDate = displayDate.toLocaleDateString('id-ID', {
   day: 'numeric',
   month: 'long',
   year: 'numeric',
@@ -44,32 +45,59 @@ const faqs =
           q: 'Bagaimana cara mengonsultasikan rencana outbound sesuai topik artikel ini?',
           a: 'Anda dapat langsung menghubungi tim Outbound Malang melalui WhatsApp atau mengisi formulir penawaran untuk mendapatkan rekomendasi lokasi dan rundown yang paling sesuai.',
         },
-        {
-          q: 'Apakah tersedia paket custom untuk perusahaan maupun sekolah?',
-          a: 'Ya, seluruh program outbound kami dapat disesuaikan dengan jumlah peserta, tujuan kegiatan, serta anggaran rombongan Anda.',
-        },
       ];
+
+const mainSchema =
+  data.schemaType === 'HowTo'
+    ? {
+        '@type': 'HowTo',
+        name: data.title,
+        description: data.description,
+      }
+    : data.schemaType === 'ItemList'
+      ? {
+          '@type': 'ItemList',
+          name: data.title,
+          description: data.description,
+        }
+      : {
+          '@type': 'Article',
+          headline: data.title,
+          description: data.description,
+          datePublished: data.pubDate.toISOString(),
+          dateModified: displayDate.toISOString(),
+          author: {
+            '@type': 'Organization',
+            name: data.author,
+          },
+          publisher: {
+            '@type': 'Organization',
+            name: SITE.name,
+            url: SITE.url,
+          },
+        };
 
 const articleSchema = {
   '@context': 'https://schema.org',
-  '@type': 'BlogPosting',
-  headline: data.title,
-  description: data.description,
-  datePublished: data.pubDate.toISOString(),
-  author: {
-    '@type': 'Person',
-    name: data.author,
-  },
-  publisher: {
-    '@type': 'Organization',
-    name: SITE.name,
-    url: SITE.url,
-  },
+  '@graph': [
+    mainSchema,
+    {
+      '@type': 'FAQPage',
+      mainEntity: faqs.map((item) => ({
+        '@type': 'Question',
+        name: item.q,
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: item.a,
+        },
+      })),
+    },
+  ],
 };
 ---
 
 <BaseLayout
-  title={`${data.title} | Blog Outbound Malang`}
+  title={data.metaTitle || `${data.title} | Blog Outbound Malang`}
   description={data.description}
   schema={articleSchema}
 >
@@ -112,11 +140,11 @@ const articleSchema = {
                 </div>
                 <div>
                   <div class="text-sm font-bold text-slate-900">{data.author}</div>
-                  <div class="text-xs text-slate-500">{data.authorRole}</div>
+                  <div class="text-xs text-slate-500">Ditinjau oleh: {data.reviewedBy}</div>
                 </div>
               </div>
-              <time datetime={data.pubDate.toISOString()} class="text-xs font-medium text-slate-500 sm:text-sm">
-                Diterbitkan {formattedDate}
+              <time datetime={displayDate.toISOString()} class="text-xs font-medium text-slate-500 sm:text-sm">
+                Diperbarui {formattedDate}
               </time>
             </div>
           </header>
@@ -125,7 +153,7 @@ const articleSchema = {
           <div class="mt-6 overflow-hidden rounded-3xl border border-slate-200 bg-slate-100 shadow-sm sm:mt-8">
             <Image
               src={data.coverImage}
-              alt={data.title}
+              alt={data.coverAlt || data.title}
               width={960}
               height={540}
               loading="eager"
@@ -135,14 +163,20 @@ const articleSchema = {
 
           <!-- Konten Artikel -->
           <div
-            class="prose prose-slate mt-8 max-w-none prose-headings:scroll-mt-24 prose-headings:font-display prose-headings:font-bold prose-headings:text-slate-900 prose-h2:mt-8 prose-h2:text-2xl prose-p:leading-relaxed prose-li:leading-relaxed prose-a:text-forest-700 prose-a:no-underline hover:prose-a:underline sm:prose-lg sm:mt-10"
+            class="prose prose-slate mt-8 max-w-none prose-headings:scroll-mt-24 prose-headings:font-display prose-headings:font-bold prose-headings:text-slate-900 prose-h2:mt-8 prose-h2:text-2xl prose-p:leading-relaxed prose-li:leading-relaxed prose-img:rounded-2xl prose-img:border prose-img:border-slate-200 prose-img:shadow-xs prose-a:text-forest-700 prose-a:no-underline hover:prose-a:underline sm:prose-lg sm:mt-10"
           >
             <Content />
           </div>
 
+          {data.sourceBasis && (
+            <div class="mt-8 rounded-2xl border border-slate-200/80 bg-slate-50/70 px-4 py-3.5 text-xs leading-relaxed text-slate-600 sm:px-5 sm:text-sm">
+              <strong class="text-slate-900">Basis Sumber:</strong> {data.sourceBasis}
+            </div>
+          )}
+
           <!-- Tags -->
           {data.tags.length > 0 && (
-            <div class="mt-10 flex flex-wrap items-center gap-2 border-t border-slate-200 pt-6">
+            <div class="mt-8 flex flex-wrap items-center gap-2 border-t border-slate-200 pt-6">
               <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Topik:</span>
               {data.tags.map((tag) => (
                 <span class="rounded-lg bg-slate-100 px-3 py-1.5 text-xs font-medium text-slate-700">
@@ -184,7 +218,9 @@ const articleSchema = {
                 <h2 id="author-bio-heading" class="font-display text-lg font-extrabold text-slate-900 sm:text-xl">
                   {data.author}
                 </h2>
-                <div class="text-xs font-semibold text-adventure-600 sm:text-sm">{data.authorRole}</div>
+                <div class="text-xs font-semibold text-adventure-600 sm:text-sm">
+                  {data.authorRole} &bull; Ditinjau oleh {data.reviewedBy}
+                </div>
                 <p class="text-sm leading-relaxed text-slate-600 sm:text-base">
                   {data.authorBio}
                 </p>
