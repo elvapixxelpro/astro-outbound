@@ -47,13 +47,13 @@ const blog = defineCollection({
       description: z.string(),
       pubDate: z.coerce.date(),
       updatedDate: z.coerce.date().optional(),
-      author: z.string().default('Tim Redaksi Wisata dan Gathering'),
-      authorRole: z.string().default('Tim Konten & Riset Outbound Malang'),
+      author: z.string().default('Elvatania Azzahra Kurnia'),
+      authorRole: z.string().default('Penulis & Kontributor Riset Outbound Malang'),
       reviewedBy: z.string().default('Fasilitator Outbound dan Praktisi Kegiatan Alam Terbuka'),
       authorBio: z
         .string()
         .default(
-          'Tim Redaksi Wisata dan Gathering Outbound Malang menyusun panduan kegiatan luar ruang berbasis riset data pariwisata dan pengalaman lapangan bersama fasilitator bersertifikasi BNSP.'
+          'Elvatania Azzahra Kurnia adalah penulis konten wisata dan penyusun informasi program outbound di Malang Raya yang berfokus pada riset lokasi, rute perjalanan rombongan, serta standar keamanan kegiatan alam terbuka.'
         ),
       sourceBasis: z.string().optional(),
       schemaType: z.enum(['Article', 'ItemList', 'HowTo']).default('Article'),

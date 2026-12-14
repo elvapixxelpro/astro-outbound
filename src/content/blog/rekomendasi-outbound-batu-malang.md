@@ -1,13 +1,12 @@
 ---
-title: "8 Rekomendasi Outbound Batu Malang dan Destinasi Wisata Sekitarnya"
-metaTitle: "8 Rekomendasi Outbound Batu Malang dan Destinasi Wisata Hits"
+title: "8 Rekomendasi Lokasi Outbound Batu Malang dan Wisata Sekitarnya"
+metaTitle: "8 Rekomendasi Lokasi Outbound Batu Malang dan Wisata Terdekat"
 description: "Temukan 8 rekomendasi outbound Batu Malang terbaik lengkap dengan destinasi wisata Batu Malang sekitarnya. Pilih lokasi paling pas untuk gathering Anda sekarang."
 pubDate: 2026-12-11
 updatedDate: 2026-12-11
-author: "Tim Redaksi Wisata dan Gathering"
-authorRole: "Tim Konten & Riset Outbound Malang"
+author: "Elvatania Azzahra Kurnia"
+authorRole: "Penulis & Koordinator Konten Wisata Batu"
 reviewedBy: "Fasilitator Outbound dan Praktisi Kegiatan Alam Terbuka"
-authorBio: "Tim Redaksi Wisata dan Gathering Outbound Malang menyusun panduan lokasi dan wisata Malang Raya berdasarkan data Dinas Pariwisata serta pengalaman koordinasi lapangan bersama panitia perusahaan dan sekolah."
 sourceBasis: "Data publik Dinas Pariwisata Kota Batu, Perhutani Kesatuan Pemangkuan Hutan Malang, dan pengetahuan umum lokasi wisata Malang Raya."
 schemaType: "ItemList"
 category: "Rekomendasi Lokasi"
@@ -27,8 +26,6 @@ faqs:
 
 Rekomendasi outbound Batu Malang terbaik meliputi Coban Rondo, Coban Talun, Coban Rais, Kaliwatu Rafting, Taman Wisata Selecta, serta beberapa resor alam berkapasitas besar yang berdekatan dengan destinasi wisata Batu Malang.
 
-## Ringkasan Inti
-
 - Wilayah Kota Batu dan Kabupaten Malang memiliki puluhan kawasan wana wisata yang dikelola bersama Perhutani dan swasta; data Dinas Pariwisata Kota Batu tahun 2024 mencatat lebih dari 100 objek wisata alam dan buatan aktif beroperasi di kawasan ini.
 - Kawasan hutan pinus seperti Coban Rondo dan Coban Talun mampu menampung rombongan besar hingga ratusan peserta sekaligus dengan udara pegunungan yang sejuk.
 - Beberapa lokasi outbound terintegrasi langsung dengan destinasi wisata Batu Malang populer seperti taman bunga, air terjun, dan pusat oleh-oleh sehingga sangat hemat waktu tempuh.
@@ -45,6 +42,9 @@ Berikut lima lokasi utama yang paling sering dipilih:
 3. **Coban Rais dan Batu Flower Garden (Junrejo, Kota Batu):** Menawarkan area perbukitan dengan pemandangan Kota Batu dari ketinggian. Rombongan dapat melakukan kegiatan *team building* di pagi hari lalu berfoto di berbagai spot wisata alam di sekitarnya.
 4. **Kaliwatu Rafting (Bumiaji, Kota Batu):** Pilihan utama bagi rombongan yang ingin menggabungkan permainan kekompakan tim di lapangan dengan aktivitas arung jeram di Sungai Brantas. Jalur arung jeramnya relatif aman untuk pemula maupun pelajar.
 5. **Taman Wisata Selecta (Bumiaji, Kota Batu):** Sangat direkomendasikan untuk acara *family gathering*. Selain memiliki lapangan terbuka, Selecta dilengkapi taman bunga luas, kolam renang, area parkir bus besar, dan fasilitas toilet yang sangat memadai.
+
+> **Rekomendasi Artikel:**
+> Lengkapi persiapan acara Anda dengan membaca [Outbound Batu Malang Lengkap dari Lokasi hingga Tips Acara](/blog/panduan-outbound-batu-malang) serta [Tips Outbound Batu Malang dan Persiapan Wisata Alam Lengkap](/blog/tips-persiapan-wisata-alam-batu-malang).
 
 ## Destinasi Wisata Batu Malang Apa yang Bisa Digabungkan Setelah Outbound?
 
@@ -66,8 +66,10 @@ Cara memilih lokasi outbound yang tepat adalah mencocokkan kapasitas lahan, ting
 - **Untuk rombongan pencinta petualangan (usia produktif):** Pilih Kaliwatu Rafting atau jalur *offroad* di sekitar Coban Talun agar peserta mendapatkan tantangan fisik yang lebih memacu adrenalin.
 - **Untuk acara keluarga (membawa balita dan lansia):** Pilih lokasi dengan kontur tanah datar, banyak tempat duduk teduh, dan akses jalan beraspal mulus seperti Selecta atau halaman resor di Kota Batu.
 
-Untuk mempelajari alur acara dari awal hingga evaluasi serta simulasi anggarannya, Anda juga dapat membaca [Panduan Outbound Batu Malang: Lokasi, Paket, dan Tips Lengkap](/blog/panduan-outbound-batu-malang).
+Untuk mempelajari alur acara dari awal hingga evaluasi serta simulasi anggarannya, Anda juga dapat membaca [Outbound Batu Malang Lengkap dari Lokasi hingga Tips Acara](/blog/panduan-outbound-batu-malang).
 
 ## Kesimpulan Praktis
 
-Memilih rekomendasi outbound Batu Malang yang tepat akan membuat acara rombongan terasa jauh lebih efisien karena lokasi kegiatan terhubung erat dengan berbagai destinasi wisata Batu Malang unggulan. Sesuaikan pilihan lapangan dengan kapasitas rombongan, kemudahan akses bus, serta profil usia peserta agar sesi pelatihan pagi dan rekreasi sore berjalan lancar tanpa terhambat jarak tempuh.
+Memilih rekomendasi outbound Batu Malang yang tepat akan membuat acara rombongan terasa jauh lebih efisien karena lokasi kegiatan terhubung erat dengan berbagai destinasi wisata Batu Malang unggulan.
+
+Sesuaikan pilihan lapangan dengan kapasitas rombongan, kemudahan akses bus, serta profil usia peserta agar sesi pelatihan pagi dan rekreasi sore berjalan lancar tanpa terhambat jarak tempuh.
