@@ -22,6 +22,11 @@ faqs:
     a: "Provider profesional umumnya sudah menyediakan kotak P3K standar untuk luka ringan di lapangan. Namun, peserta yang memiliki kondisi kesehatan khusus tetap wajib membawa obat pribadi masing-masing karena tim lapangan tidak menyediakan obat resep khusus."
   - q: "Bagaimana cara menjaga ponsel tetap aman saat mengikuti wisata alam dan outbound?"
     a: "Masukkan ponsel ke dalam kantong kedap air (waterproof pouch) jika ingin tetap membawanya untuk berfoto, atau titipkan kepada panitia dokumentasi selama sesi permainan berlangsung agar Anda bisa bergerak lebih leluasa."
+conclusion:
+  title: "Kesimpulan Praktis"
+  paragraphs:
+    - "Menerapkan tips outbound Batu Malang dan persiapan wisata alam sejak sebelum berangkat memastikan seluruh peserta dapat menikmati acara dengan aman dan nyaman."
+    - "Lengkapi perlengkapan dasar seperti sepatu antiselip, pakaian cepat kering, baju ganti, serta obat pribadi, lalu selalu ikuti arahan fasilitator dan pantau kondisi cuaca agar kegiatan luar ruang berjalan lancar dari awal hingga selesai."
 ---
 
 Tips outbound Batu Malang yang paling penting meliputi pemilihan pakaian olahraga menyerap keringat, penggunaan sepatu antiselip, kesiapan baju ganti, serta penyesuaian jadwal terhadap cuaca pegunungan.
@@ -67,9 +72,3 @@ Kesalahan persiapan yang paling sering terjadi adalah memakai sandal jepit saat 
 - **Lupa minum air karena tidak merasa gerah:** Udara sejuk Kota Batu sering membuat peserta lupa haus, padahal tubuh tetap kehilangan banyak cairan selama aktivitas fisik.
 
 Untuk memilih venue yang tepat sesuai karakter rombongan atau memahami gambaran biaya paketnya, silakan baca [8 Rekomendasi Outbound Batu Malang dan Destinasi Wisata Hits](/blog/rekomendasi-outbound-batu-malang) serta [Outbound Batu Malang Lengkap dari Lokasi hingga Tips Acara](/blog/panduan-outbound-batu-malang).
-
-## Kesimpulan Praktis
-
-Menerapkan tips outbound Batu Malang dan persiapan wisata alam sejak sebelum berangkat memastikan seluruh peserta dapat menikmati acara dengan aman dan nyaman.
-
-Lengkapi perlengkapan dasar seperti sepatu antiselip, pakaian cepat kering, baju ganti, serta obat pribadi, lalu selalu ikuti arahan fasilitator dan pantau kondisi cuaca agar kegiatan luar ruang berjalan lancar dari awal hingga selesai.

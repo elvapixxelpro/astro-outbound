@@ -23,6 +23,11 @@ faqs:
     a: "Ya, keduanya bisa digabungkan dalam satu hari asalkan jadwal dimulai sejak pukul 08.00 WIB, misalnya sesi offroad atau fun games pada pagi hari lalu dilanjutkan arung jeram setelah istirahat makan siang."
   - q: "Destinasi wisata Batu Malang mana yang paling dekat dari lokasi outbound Coban Rondo?"
     a: "Flora Wisata Santerra de Laponte dan kawasan wisata kuliner susu Pujon merupakan destinasi paling dekat dari Coban Rondo, yakni hanya sekitar 10 hingga 15 menit perjalanan darat."
+conclusion:
+  title: "Kesimpulan Praktis"
+  paragraphs:
+    - "Beragam rekomendasi kegiatan outbound Batu Malang memudahkan panitia menyusun agenda yang dinamis sekaligus hemat waktu karena berdekatan dengan banyak destinasi wisata populer."
+    - "Sesuaikan pilihan aktivitas dan lokasi dengan kapasitas rombongan serta usia peserta agar sesi pelatihan pagi dan rekreasi sore berjalan lancar."
 ---
 
 Rekomendasi kegiatan outbound Batu Malang terpopuler meliputi *team building* di Coban Rondo, arung jeram Kaliwatu, *paintball* Coban Talun, *offroad* hutan pinus, serta *fun games* keluarga di Selecta.
@@ -68,9 +73,3 @@ Cara memilih kegiatan outbound yang tepat adalah mencocokkan tingkat intensitas 
 - **Rombongan keluarga dengan balita dan lansia:** Pilih *fun games* ringan di halaman resor Kota Batu atau Taman Wisata Selecta yang berkontur datar dan memiliki banyak tempat duduk teduh.
 
 Untuk merencanakan akses kendaraan rombongan dengan aman sejak awal, jangan lupa membaca [Rute ke Lokasi Outbound Batu dari Surabaya, Malang, dan Arah Barat](/blog/rute-ke-lokasi-outbound-batu).
-
-## Kesimpulan Praktis
-
-Beragam rekomendasi kegiatan outbound Batu Malang memudahkan panitia menyusun agenda yang dinamis sekaligus hemat waktu karena berdekatan dengan banyak destinasi wisata populer.
-
-Sesuaikan pilihan aktivitas dan lokasi dengan kapasitas rombongan serta usia peserta agar sesi pelatihan pagi dan rekreasi sore berjalan lancar.

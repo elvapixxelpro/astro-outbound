@@ -26,6 +26,12 @@ faqs:
     a: "Tersedia sangat banyak pilihan paket menginap dua hari satu malam, mulai dari konsep berkemah nyaman di Coban Talun dan Coban Rondo hingga kamar hotel berbintang di kawasan Songgoriti dan Bumiaji."
   - q: "Berapa lama sebelumnya panitia harus memesan lokasi outbound di Kota Batu?"
     a: "Panitia disarankan memesan lokasi dan penyedia jasa minimal 3 hingga 4 minggu sebelum hari pelaksanaan, atau lebih awal apabila acara jatuh pada akhir pekan panjang dan akhir tahun."
+conclusion:
+  title: "Kesimpulan"
+  paragraphs:
+    - "Memilih tempat outbound view gunung Batu yang tepat menggabungkan keindahan panorama Gunung Arjuno dan Panderman dengan kelayakan lapangan, kemudahan akses bus, serta kelengkapan fasilitas pendukung."
+    - "Lokasi seperti Coban Talun, Coban Rondo, Coban Rais, Gunung Banyak, dan resor lereng Panderman masing-masing menawarkan keunggulan tersendiri bagi perusahaan, sekolah, maupun komunitas."
+    - "Jadwalkan kegiatan utama sejak pagi hari, lakukan survei lokasi atau verifikasi akses kendaraan lebih awal, dan siapkan ruang cadangan cuaca agar agenda gathering Anda di Kota Batu berjalan lancar serta penuh kesan baik."
 ---
 
 Tempat outbound view gunung Batu yang paling direkomendasikan meliputi Coban Talun, Coban Rais, Gunung Banyak, Coban Rondo, dan kawasan resor lereng Panderman yang sejuk serta luas.
@@ -128,11 +134,3 @@ Menghindari kekeliruan berikut akan menjaga kenyamanan peserta dari awal hingga 
 - **Mengabaikan jarak tempuh dan kepadatan lalu lintas akhir pekan** di Jalan Ir Soekarno sehingga rombongan tiba terlalu siang saat puncak gunung sudah tertutup kabut.
 - **Tidak mengonfirmasi ketersediaan tempat berteduh serta jumlah toilet** yang sebanding dengan ukuran rombongan, yang kerap menimbulkan antrean panjang saat jam istirahat makan siang.
 - **Lupa menginformasikan suhu dingin pagi hari kepada peserta** sehingga banyak peserta datang tanpa membawa jaket tipis atau sepatu olahraga antiselip.
-
-## Kesimpulan
-
-Memilih tempat outbound view gunung Batu yang tepat menggabungkan keindahan panorama Gunung Arjuno dan Panderman dengan kelayakan lapangan, kemudahan akses bus, serta kelengkapan fasilitas pendukung.
-
-Lokasi seperti Coban Talun, Coban Rondo, Coban Rais, Gunung Banyak, dan resor lereng Panderman masing-masing menawarkan keunggulan tersendiri bagi perusahaan, sekolah, maupun komunitas.
-
-Jadwalkan kegiatan utama sejak pagi hari, lakukan survei lokasi atau verifikasi akses kendaraan lebih awal, dan siapkan ruang cadangan cuaca agar agenda gathering Anda di Kota Batu berjalan lancar serta penuh kesan baik.

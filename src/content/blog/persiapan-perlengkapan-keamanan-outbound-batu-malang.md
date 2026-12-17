@@ -23,6 +23,11 @@ faqs:
     a: "Ya, provider umumnya hanya menyediakan kotak P3K standar untuk luka ringan di lapangan. Peserta yang membutuhkan obat resep khusus atau memiliki riwayat penyakit tertentu tetap wajib membawa obat pribadi masing-masing."
   - q: "Bagaimana cara aman membawa ponsel saat mengikuti kegiatan outbound di alam terbuka?"
     a: "Gunakan kantong kedap air (waterproof pouch) bertali leher jika ingin tetap membawa ponsel untuk berfoto, atau titipkan kepada panitia dokumentasi selama permainan berlangsung agar Anda dapat bergerak lebih bebas."
+conclusion:
+  title: "Kesimpulan Praktis"
+  paragraphs:
+    - "Menerapkan persiapan perlengkapan dan standar keamanan sejak awal memastikan setiap peserta dapat menikmati seluruh rangkaian permainan dengan nyaman."
+    - "Lengkapi perlengkapan dasar seperti sepatu antiselip, pakaian cepat kering, baju ganti, serta obat pribadi, lalu selalu ikuti arahan fasilitator dan pantau kondisi cuaca agar kegiatan luar ruang berjalan lancar dari awal hingga selesai."
 ---
 
 Persiapan perlengkapan dan keamanan peserta outbound Batu Malang yang paling penting meliputi penggunaan pakaian olahraga cepat kering, sepatu bersol antiselip, kesiapan baju ganti, serta pemantauan cuaca pegunungan sebelum berangkat.
@@ -66,9 +71,3 @@ Kesalahan persiapan yang paling sering dilakukan peserta outbound Batu Malang ad
 - **Memakai sandal jepit atau sepatu bersol licin:** Sandal mudah putus dan tidak melindungi jari kaki saat melangkah di permukaan tanah tidak rata atau akar pohon.
 - **Membawa perhiasan dan gawai mahal saat bermain:** Simpan jam tangan mewah, perhiasan, dan dompet di dalam tas yang dititipkan di bus atau loker aman agar tidak hilang maupun rusak terkena air.
 - **Mengabaikan instruksi keselamatan fasilitator:** Setiap permainan memiliki aturan teknis untuk mencegah benturan fisik; mengikuti arahan pemandu menjaga suasana tetap seru dan aman bagi semua peserta.
-
-## Kesimpulan Praktis
-
-Menerapkan persiapan perlengkapan dan standar keamanan sejak awal memastikan setiap peserta dapat menikmati seluruh rangkaian permainan dengan nyaman.
-
-Lengkapi perlengkapan dasar seperti sepatu antiselip, pakaian cepat kering, baju ganti, serta obat pribadi, lalu selalu ikuti arahan fasilitator dan pantau kondisi cuaca agar kegiatan luar ruang berjalan lancar dari awal hingga selesai.

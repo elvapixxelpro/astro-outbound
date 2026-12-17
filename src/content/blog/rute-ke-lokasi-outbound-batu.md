@@ -27,6 +27,11 @@ faqs:
     a: "Jalur Cangar memiliki tanjakan dan turunan sangat curam serta rawan berkabut, sehingga tidak direkomendasikan untuk bus pariwisata dan hanya cocok bagi mobil pribadi berpenumpang sedikit dengan kondisi rem prima."
   - q: "Bagaimana cara menghindari kemacetan di Jalan Ir Soekarno Kota Batu?"
     a: "Pengendara mobil pribadi dapat menggunakan jalur alternatif Karangploso menuju Giripurno untuk arah utara, atau jalur Dau menuju Dadaprejo dan Oro-Oro Ombo untuk arah selatan Kota Batu."
+conclusion:
+  title: "Kesimpulan"
+  paragraphs:
+    - "Menentukan rute ke lokasi outbound Batu secara cermat merupakan fondasi utama kelancaran acara rombongan perusahaan, sekolah, maupun komunitas."
+    - "Jalur Gerbang Tol Singosari melalui Karangploso dan Pendem tetap menjadi koridor paling aman bagi bus besar dari arah Surabaya, sementara jalur Pujon melayani akses efektif dari sisi barat. Selalu berangkat lebih awal, periksa kesiapan rem kendaraan, hindari jalan pintas sempit, dan konfirmasikan akses parkir bus kepada pengelola lokasi sebelum hari pelaksanaan."
 ---
 
 Rute ke lokasi outbound Batu paling aman ditempuh melalui Gerbang Tol Singosari menuju Karangploso dan Pendem, atau melalui jalur barat Pujon bagi rombongan dari Kediri dan Jombang.
@@ -128,9 +133,3 @@ Menghindari empat kesalahan berikut akan menjaga keamanan rombongan selama perja
 - **Tidak Mengecek Kondisi Rem dan Pendingin Mesin Sebelum Berangkat** meningkatkan risiko mogok di tanjakan panjang Karangploso maupun jalur berkelok Payung Pujon.
 
 Sebagai rujukan tambahan mengenai keselamatan jalan dan informasi resmi kawasan pariwisata nasional, panitia dapat memantau kanal informasi dari Kementerian Pariwisata dan Ekonomi Kreatif Republik Indonesia (kemenparekraf.go.id).
-
-## Kesimpulan
-
-Menentukan rute ke lokasi outbound Batu secara cermat merupakan fondasi utama kelancaran acara rombongan perusahaan, sekolah, maupun komunitas.
-
-Jalur Gerbang Tol Singosari melalui Karangploso dan Pendem tetap menjadi koridor paling aman bagi bus besar dari arah Surabaya, sementara jalur Pujon melayani akses efektif dari sisi barat. Selalu berangkat lebih awal, periksa kesiapan rem kendaraan, hindari jalan pintas sempit, dan konfirmasikan akses parkir bus kepada pengelola lokasi sebelum hari pelaksanaan.

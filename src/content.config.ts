@@ -71,6 +71,12 @@ const blog = defineCollection({
           })
         )
         .default([]),
+      conclusion: z
+        .object({
+          title: z.string(),
+          paragraphs: z.array(z.string()),
+        })
+        .optional(),
     }),
 });
 

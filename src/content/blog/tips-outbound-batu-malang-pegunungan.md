@@ -22,6 +22,11 @@ faqs:
     a: "Ya, fasilitator profesional akan memisahkan peran atau menyesuaikan jenis permainan tanpa benturan dan lompatan berat sehingga peserta senior maupun ibu hamil tetap dapat terlibat aktif secara aman."
   - q: "Bagaimana cara menghemat anggaran paket outbound Batu Malang untuk rombongan besar?"
     a: "Cara menghemat anggaran adalah memilih jadwal pelaksanaan pada hari kerja, menentukan lokasi searah tanpa banyak perpindahan kendaraan, serta memesan paket terpadu yang sudah mencakup lapangan, konsumsi, dan fasilitator."
+conclusion:
+  title: "Kesimpulan"
+  paragraphs:
+    - "Menerapkan tips outbound Batu Malang secara disiplin sejak tahap perencanaan membuat kegiatan di kawasan pegunungan berlangsung aman, tertib, dan penuh keakraban."
+    - "Pilih vendor dengan fasilitator bersertifikat, manfaatkan cuaca cerah pagi hari untuk sesi inti di lapangan, siapkan aula cadangan hujan, serta pastikan seluruh peserta membawa pakaian dan alas kaki yang sesuai medan."
 ---
 
 Menerapkan tips outbound Batu Malang di area pegunungan meliputi pemilihan fasilitator bersertifikat, penyesuaian intensitas permainan dengan usia peserta, penyiapan pakaian hangat tipis, serta rencana cadangan cuaca.
@@ -79,9 +84,3 @@ Susun jadwal agar rombongan tiba di lokasi maksimal pukul 07.30 WIB, lanjutkan s
 Apabila hujan turun lebih awal, pastikan penyedia jasa telah menyiapkan daftar permainan alternatif di dalam aula tertutup agar suasana keakraban tetap meriah tanpa harus membubarkan acara.
 
 Pada sore hari setelah sesi selesai, rombongan dapat mengunjungi destinasi wisata Batu Malang terdekat seperti kebun petik apel atau pusat oleh-oleh sebelum kembali ke kota asal.
-
-## Kesimpulan
-
-Menerapkan tips outbound Batu Malang secara disiplin sejak tahap perencanaan membuat kegiatan di kawasan pegunungan berlangsung aman, tertib, dan penuh keakraban.
-
-Pilih vendor dengan fasilitator bersertifikat, manfaatkan cuaca cerah pagi hari untuk sesi inti di lapangan, siapkan aula cadangan hujan, serta pastikan seluruh peserta membawa pakaian dan alas kaki yang sesuai medan.

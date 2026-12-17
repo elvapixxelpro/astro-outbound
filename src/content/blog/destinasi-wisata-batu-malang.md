@@ -23,6 +23,11 @@ faqs:
     a: "Ya, banyak hotel berbintang dan resor di kawasan Songgoriti, Oro-Oro Ombo, dan Jalan Ir Soekarno memiliki halaman rumput luas yang dirancang khusus untuk kegiatan outbound dan gathering tanpa harus berpindah lokasi."
   - q: "Kapan musim terbaik untuk berkunjung ke wisata petik apel di Batu Malang?"
     a: "Wisata petik apel di Kota Batu umumnya buka sepanjang tahun karena jadwal panen kebun petani diatur bergiliran, namun kualitas buah paling segar dan cuaca paling cerah biasanya ditemui pada bulan Mei hingga September."
+conclusion:
+  title: "Kesimpulan"
+  paragraphs:
+    - "Keberagaman destinasi wisata Batu Malang memudahkan panitia merancang acara yang memadukan permainan kelompok, penyegaran pikiran, dan wisata keluarga dalam satu perjalanan singkat."
+    - "Dengan memilih lokasi searah seperti koridor Bumiaji atau Pujon serta memastikan ketersediaan fasilitas pendukung bagi rombongan, agenda gathering perusahaan maupun sekolah Anda akan berjalan rapi dan meninggalkan kesan positif bagi seluruh peserta."
 ---
 
 Pilihan destinasi wisata Batu Malang terbaik untuk kegiatan kelompok meliputi Coban Rondo, Coban Talun, Coban Rais, Taman Rekreasi Selecta, serta kawasan wisata tematik di Junrejo dan Oro-Oro Ombo.
@@ -93,9 +98,3 @@ Pengelompokan lokasi searah mencegah rombongan terjebak kemacetan berulang di pu
 Agar perpindahan antarobjek berjalan lancar tanpa tersesat, pastikan pengemudi rombongan sudah mempelajari [rute ke lokasi outbound Batu](/blog/rute-ke-lokasi-outbound-batu) sejak sebelum keberangkatan.
 
 Selain itu, panitia dapat melengkapi persiapan teknis kegiatan dengan membaca [tips outbound Batu Malang untuk panitia dan peserta](/blog/tips-outbound-batu-malang).
-
-## Kesimpulan
-
-Keberagaman destinasi wisata Batu Malang memudahkan panitia merancang acara yang memadukan permainan kelompok, penyegaran pikiran, dan wisata keluarga dalam satu perjalanan singkat.
-
-Dengan memilih lokasi searah seperti koridor Bumiaji atau Pujon serta memastikan ketersediaan fasilitas pendukung bagi rombongan, agenda gathering perusahaan maupun sekolah Anda akan berjalan rapi dan meninggalkan kesan positif bagi seluruh peserta.

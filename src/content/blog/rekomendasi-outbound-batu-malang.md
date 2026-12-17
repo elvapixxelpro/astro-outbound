@@ -22,6 +22,11 @@ faqs:
     a: "Umumnya tiket masuk kawasan wisata sudah termasuk di dalam paket outbound yang ditawarkan provider. Namun, untuk wahana tambahan di dalam lokasi seperti taman labirin, spot foto berbayar, atau tiket masuk objek wisata lain di sore hari, biayanya biasanya dihitung terpisah sesuai kesepakatan awal."
   - q: "Lokasi outbound mana yang paling dekat dari pusat Kota Batu?"
     a: "Kaliwatu Rafting dan kawasan Coban Rais merupakan dua pilihan yang paling dekat dari pusat Kota Batu, yakni sekitar 10 hingga 20 menit perjalanan darat dalam kondisi lalu lintas normal."
+conclusion:
+  title: "Kesimpulan Praktis"
+  paragraphs:
+    - "Memilih rekomendasi outbound Batu Malang yang tepat akan membuat acara rombongan terasa jauh lebih efisien karena lokasi kegiatan terhubung erat dengan berbagai destinasi wisata Batu Malang unggulan."
+    - "Sesuaikan pilihan lapangan dengan kapasitas rombongan, kemudahan akses bus, serta profil usia peserta agar sesi pelatihan pagi dan rekreasi sore berjalan lancar tanpa terhambat jarak tempuh."
 ---
 
 Rekomendasi outbound Batu Malang terbaik meliputi Coban Rondo, Coban Talun, Coban Rais, Kaliwatu Rafting, Taman Wisata Selecta, serta beberapa resor alam berkapasitas besar yang berdekatan dengan destinasi wisata Batu Malang.
@@ -67,9 +72,3 @@ Cara memilih lokasi outbound yang tepat adalah mencocokkan kapasitas lahan, ting
 - **Untuk acara keluarga (membawa balita dan lansia):** Pilih lokasi dengan kontur tanah datar, banyak tempat duduk teduh, dan akses jalan beraspal mulus seperti Selecta atau halaman resor di Kota Batu.
 
 Untuk mempelajari alur acara dari awal hingga evaluasi serta simulasi anggarannya, Anda juga dapat membaca [Outbound Batu Malang Lengkap dari Lokasi hingga Tips Acara](/blog/panduan-outbound-batu-malang).
-
-## Kesimpulan Praktis
-
-Memilih rekomendasi outbound Batu Malang yang tepat akan membuat acara rombongan terasa jauh lebih efisien karena lokasi kegiatan terhubung erat dengan berbagai destinasi wisata Batu Malang unggulan.
-
-Sesuaikan pilihan lapangan dengan kapasitas rombongan, kemudahan akses bus, serta profil usia peserta agar sesi pelatihan pagi dan rekreasi sore berjalan lancar tanpa terhambat jarak tempuh.

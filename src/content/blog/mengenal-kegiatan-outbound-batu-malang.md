@@ -27,6 +27,11 @@ faqs:
     a: "Ya, aman selama panitia memilih jenis permainan yang sesuai dengan rentang usia peserta serta bekerja sama dengan provider yang menerapkan prosedur keselamatan jelas dan menggunakan peralatan terawat."
   - q: "Fasilitas apa saja yang umumnya sudah termasuk dalam paket outbound?"
     a: "Paket standar umumnya mencakup tiket masuk kawasan, sewa lapangan, fasilitator profesional, peralatan permainan, sound system, air mineral, satu kali kudapan (snack), satu kali makan siang, serta dokumentasi foto dasar."
+conclusion:
+  title: "Kesimpulan Praktis"
+  paragraphs:
+    - "Kegiatan outbound Batu Malang merupakan solusi efektif untuk membangun kekompakan tim sekaligus menyegarkan pikiran di tengah kesejukan alam pegunungan."
+    - "Pastikan panitia menetapkan tujuan acara sejak awal, menyesuaikan jenis aktivitas dengan profil usia peserta, memantau prakiraan cuaca, serta memilih provider tepercaya minimal tiga minggu sebelum hari pelaksanaan agar seluruh rangkaian acara berjalan aman dan berkesan."
 ---
 
 Kegiatan outbound Batu Malang adalah program pelatihan luar ruang dan rekreasi tim di kawasan pegunungan Kota Batu dan Malang untuk melatih komunikasi serta kekompakan peserta.
@@ -103,9 +108,3 @@ Kesalahan umum saat merencanakan kegiatan outbound Batu Malang meliputi mengabai
 - **Tidak memantau cuaca dan menyiapkan aula cadangan:** Kawasan Kota Batu sering mengalami hujan lokal pada siang atau sore hari, terutama antara November hingga Maret.
 - **Memesan terlalu dekat dengan tanggal acara:** Pada akhir pekan panjang dan akhir tahun, lokasi outbound populer serta hotel di Batu cepat penuh. Pemesanan idealnya dilakukan 3 hingga 4 minggu sebelumnya.
 - **Mengabaikan riwayat kesehatan peserta:** Memaksakan permainan fisik berat tanpa mendata peserta yang memiliki riwayat cedera atau kelelahan berisiko mengganggu kelancaran acara.
-
-## Kesimpulan Praktis
-
-Kegiatan outbound Batu Malang merupakan solusi efektif untuk membangun kekompakan tim sekaligus menyegarkan pikiran di tengah kesejukan alam pegunungan.
-
-Pastikan panitia menetapkan tujuan acara sejak awal, menyesuaikan jenis aktivitas dengan profil usia peserta, memantau prakiraan cuaca, serta memilih provider tepercaya minimal tiga minggu sebelum hari pelaksanaan agar seluruh rangkaian acara berjalan aman dan berkesan.

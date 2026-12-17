@@ -26,6 +26,11 @@ faqs:
     a: "Ya, aman selama panitia memilih paket yang sesuai dengan rentang usia peserta serta menggunakan jasa provider yang memiliki standar keselamatan jelas, peralatan terawat, dan fasilitator berpengalaman."
   - q: "Apa saja yang biasanya sudah termasuk dalam paket outbound?"
     a: "Paket standar umumnya mencakup tiket masuk lokasi, sewa lahan, pemandu atau fasilitator profesional, perlengkapan permainan, pengeras suara (sound system), air mineral, satu kali kudapan (snack), satu kali makan siang, serta dokumentasi dasar."
+conclusion:
+  title: "Kesimpulan Praktis"
+  paragraphs:
+    - "Outbound Batu Malang merupakan pilihan strategis untuk membangun kekompakan tim sekaligus menyegarkan pikiran berkat kesejukan alam pegunungan dan kelengkapan fasilitas wisatanya."
+    - "Pastikan panitia menentukan tujuan acara sejak awal, memilih lokasi yang sesuai profil peserta, mengecek prakiraan cuaca sebelum berangkat, serta bekerja sama dengan provider tepercaya agar seluruh rangkaian kegiatan berjalan aman dan berkesan."
 ---
 
 Outbound Batu Malang adalah program pelatihan luar ruang dan rekreasi tim yang memanfaatkan kesejukan alam pegunungan Kota Batu dan Kabupaten Malang untuk membangun kekompakan peserta.
@@ -103,9 +108,3 @@ Kesalahan umum saat merencanakan outbound Batu Malang meliputi tidak mengecek pr
 - **Mengabaikan kondisi cuaca pegunungan:** Kota Batu sering mengalami hujan lokal pada siang atau sore hari, terutama antara November hingga Maret. Pastikan Anda juga membaca [Tips Outbound Batu Malang dan Persiapan Wisata Alam Lengkap](/blog/tips-persiapan-wisata-alam-batu-malang) sebelum hari keberangkatan.
 - **Tidak memesan jadwal jauh hari:** Pada akhir pekan panjang dan akhir tahun, lokasi outbound populer serta hotel di Batu cepat penuh. Pemesanan idealnya dilakukan 3 hingga 4 minggu sebelumnya.
 - **Memaksakan permainan fisik berat untuk semua peserta:** Jika rombongan terdiri dari berbagai rentang usia, pastikan provider menyesuaikan tingkat kesulitan permainan agar tidak memicu kelelahan atau cedera.
-
-## Kesimpulan Praktis
-
-Outbound Batu Malang merupakan pilihan strategis untuk membangun kekompakan tim sekaligus menyegarkan pikiran berkat kesejukan alam pegunungan dan kelengkapan fasilitas wisatanya.
-
-Pastikan panitia menentukan tujuan acara sejak awal, memilih lokasi yang sesuai profil peserta, mengecek prakiraan cuaca sebelum berangkat, serta bekerja sama dengan provider tepercaya agar seluruh rangkaian kegiatan berjalan aman dan berkesan.

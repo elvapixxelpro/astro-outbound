@@ -23,6 +23,11 @@ faqs:
     a: "Peserta yang tidak bisa berenang tetap aman mengikuti arung jeram di sungai wisata Kota Batu selama mengenakan rompi pelampung dan helm standar, mengikuti pengarahan awal, serta didampingi pemandu perahu berpengalaman."
   - q: "Berapa kisaran biaya paket outbound Batu Malang per orang?"
     a: "Biaya paket outbound Batu Malang secara umum dapat bervariasi tergantung jumlah peserta, pilihan lokasi, jenis permainan, serta fasilitas konsumsi dan tambahan wahana seperti offroad atau arung jeram."
+conclusion:
+  title: "Kesimpulan"
+  paragraphs:
+    - "Menerapkan tips outbound Batu Malang secara terstruktur membantu panitia menghadirkan kegiatan luar ruang yang aman, seru, dan berdampak nyata bagi kekompakan tim."
+    - "Mulai dari memetakan profil peserta, memilih vendor berfasilitator kompeten, menyiapkan rencana cadangan cuaca, hingga memastikan kesiapan pakaian lapangan setiap peserta, seluruh detail tersebut akan menjadikan agenda gathering di Kota Batu berjalan lancar dan penuh kesan baik."
 ---
 
 Menerapkan tips outbound Batu Malang yang tepat meliputi penentuan tujuan kegiatan, pemilihan provider bersertifikat, pengecekan perlengkapan peserta, serta penyiapan rencana cadangan saat hujan turun.
@@ -77,9 +82,3 @@ Suhu pagi hari di kawasan hutan pinus seperti Coban Rondo atau Coban Talun teras
 - **Obat-Obatan Pribadi dan Hidrasi** seperti obat alergi, obat asma, minyak kayu putih, serta botol minum pribadi guna mengurangi penggunaan plastik sekali pakai di kawasan wisata alam.
 
 Jika jadwal masih menyisakan waktu luang pada sore hari setelah kegiatan selesai, rombongan dapat mengunjungi beberapa [destinasi wisata Batu Malang](/blog/destinasi-wisata-batu-malang) terdekat untuk bersantai dan membeli oleh-oleh.
-
-## Kesimpulan
-
-Menerapkan tips outbound Batu Malang secara terstruktur membantu panitia menghadirkan kegiatan luar ruang yang aman, seru, dan berdampak nyata bagi kekompakan tim.
-
-Mulai dari memetakan profil peserta, memilih vendor berfasilitator kompeten, menyiapkan rencana cadangan cuaca, hingga memastikan kesiapan pakaian lapangan setiap peserta, seluruh detail tersebut akan menjadikan agenda gathering di Kota Batu berjalan lancar dan penuh kesan baik.
