@@ -4,8 +4,8 @@ export const SITE = {
   description:
     'Penyedia jasa Outbound Malang, Paket Team Building Batu, LDKS Sekolah, Rafting Kasembon, dan Jeep Offroad Bromo dengan fasilitator tersertifikasi BNSP dan harga transparan.',
   url: 'https://outboundmalang-ten.vercel.app',
-  whatsappNumber: '6281234567890',
-  whatsappDisplay: '+62 812-3456-7890',
+  whatsappNumber: '62895637280400',
+  whatsappDisplay: '0895-6372-80400',
   email: 'halo@outboundmalang-ten.vercel.app',
   address: 'Jl. Panglima Sudirman No. 88, Pesanggrahan, Kec. Batu, Kota Batu, Jawa Timur 65313',
   hours: 'Setiap Hari, 07.00 – 21.00 WIB',
