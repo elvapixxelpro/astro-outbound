@@ -12,8 +12,8 @@ schemaType: "ItemList"
 category: "Hutan Pinus & Venue"
 tags: ["tempat outbound hutan pinus malang", "Outbound Batu Malang", "Destinasi Wisata Batu Malang", "Coban Rondo", "Coban Talun", "Bedengan Dau", "Coban Rais", "Precet Forest Park", "Tips Outbound Batu Malang"]
 readingTime: "8 menit baca"
-coverImage: "../../assets/images/tempat-outbound-hutan-pinus-malang-rondo.jpg"
-coverAlt: "Lapangan luas di bawah pepohonan rindang tempat outbound hutan pinus Malang Coban Rondo"
+coverImage: "../../assets/images/lapangan-rumput-teduh-hutan-pinus-pagi.webp"
+coverAlt: "Hamparan lapangan rumput hijau datar dan rindang di bawah tegakan pohon pinus tinggi dengan cahaya matahari pagi di Malang"
 featured: true
 faqs:
   - q: "Tempat outbound hutan pinus Malang mana yang paling cocok untuk rombongan bus besar?"
@@ -85,7 +85,7 @@ Akses jalan menuju Coban Talun sudah beraspal mulus melalui Jalan Raya Selecta s
 
 Bagi sekolah, organisasi mahasiswa, maupun komunitas yang mencari tempat outbound hutan pinus Malang berbiaya terjangkau dengan suasana masih sangat alami, Bedengan di Desa Selorejo Kecamatan Dau adalah pilihan tepat.
 
-![Peserta outbound Batu Malang mengikuti permainan kerja sama tim di kawasan hutan pinus yang teduh](../../assets/images/kegiatan-outbound-hutan-pinus-batu.jpg)
+![Peserta outbound saling membantu menjaga keseimbangan saat menyeberangi jembatan papan kayu gantung bertali di antara pohon pinus](../../assets/images/jembatan-tali-kayu-outbound-hutan-pinus.webp)
 
 Keunggulan utamanya adalah perpaduan hutan pinus lebat dengan aliran sungai jernih berbatu dangkal tepat di sisi lapangan kegiatan.
 

@@ -13,8 +13,8 @@ schemaType: "ItemList"
 category: "Rekomendasi Aktivitas"
 tags: ["rekomendasi kegiatan outbound batu malang", "Destinasi wisata Batu Malang", "Coban Rondo", "Coban Talun", "Kaliwatu Rafting", "Taman Wisata Selecta", "Paintball Batu", "Offroad Batu", "Santerra de Laponte"]
 readingTime: "6 menit baca"
-coverImage: "../../assets/images/rafting-rekomendasi-kegiatan-outbound-batu-malang.jpg"
-coverAlt: "Aktivitas arung jeram di sungai sebagai rekomendasi kegiatan outbound Batu Malang"
+coverImage: "../../assets/images/arung-jeram-perahu-karet-sungai-batu.webp"
+coverAlt: "Rombongan peserta mengenakan helm dan pelampung oranye mendayung perahu karet melewati jeram sungai saat aktivitas arung jeram di Batu Malang"
 featured: false
 faqs:
   - q: "Apakah semua lokasi rekomendasi kegiatan outbound Batu Malang bisa dilalui bus besar?"
@@ -56,7 +56,7 @@ Berikut lima pilihan aktivitas utama yang paling sering dipilih:
 
 Destinasi wisata Batu Malang yang paling praktis dikunjungi setelah sesi outbound pagi meliputi Flora Wisata Santerra de Laponte, Museum Angkut, Jatim Park, dan kawasan petik apel.
 
-![Kawasan hutan pinus dan taman rekreasi di destinasi wisata Batu Malang](../../assets/images/destinasi-wisata-batu-malang-outbound.jpg)
+![Area lapangan rumput outbound dilengkapi gazebo kayu dan instalasi tali rintangan di hutan pinus Batu Malang](../../assets/images/lapangan-outbound-gazebo-low-ropes-hutan-pinus.webp)
 
 Karena kegiatan lapangan umumnya selesai sekitar pukul 13.00 atau 14.00 WIB setelah makan siang, rombongan dapat memanfaatkan waktu sore untuk berekreasi di lokasi searah:
 

@@ -13,8 +13,8 @@ schemaType: "HowTo"
 category: "Tips Acara"
 tags: ["tips outbound batu malang", "Vendor outbound Batu", "Fasilitator bersertifikat BNSP", "Perlengkapan outbound", "Rencana cadangan hujan", "Keamanan kegiatan luar ruang", "Anggaran gathering"]
 readingTime: "7 menit baca"
-coverImage: "../../assets/images/tips-outbound-batu-malang-tim.jpg"
-coverAlt: "Peserta mengikuti permainan kekompakan tim dengan penerapan tips outbound Batu Malang yang aman"
+coverImage: "../../assets/images/permainan-estafet-hula-hoop-lingkaran-tim.webp"
+coverAlt: "Rombongan peserta outbound bergandengan tangan dalam lingkaran sambil tertawa memainkan estafet simpai hula hoop di lapangan rumput hutan pinus"
 featured: true
 faqs:
   - q: "Berapa durasi ideal pelaksanaan kegiatan outbound di Batu Malang?"
@@ -72,7 +72,7 @@ Perhatikan empat indikator berikut saat menyeleksi penyedia jasa.
 
 Perlengkapan wajib bagi peserta outbound di Kota Batu meliputi pakaian olahraga menyerap keringat, sepatu kets antiselip, jaket tipis, baju ganti lengkap, obat pribadi, serta botol minum isi ulang.
 
-![Pakaian olahraga nyaman, sepatu kets, dan jaket tipis untuk peserta outbound di Kota Batu](../../assets/images/perlengkapan-peserta-outbound-batu.jpg)
+![Sepatu trekking antiselip, jaket tahan angin, topi, botol minum isi ulang, dan tas ransel sebagai perlengkapan peserta outbound di Kota Batu](../../assets/images/sepatu-trekking-jaket-tumbler-ransel-outbound.webp)
 
 Suhu pagi hari di kawasan hutan pinus seperti Coban Rondo atau Coban Talun terasa cukup dingin, namun dapat berubah menjadi hangat saat matahari meninggi dan peserta mulai aktif bergerak. Oleh karena itu, sampaikan daftar bawaan berikut kepada seluruh peserta beberapa hari sebelum berangkat.
 

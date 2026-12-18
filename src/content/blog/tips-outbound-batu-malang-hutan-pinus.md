@@ -12,8 +12,8 @@ schemaType: "HowTo"
 category: "Tips & Hutan Pinus"
 tags: ["tips outbound batu malang", "Tempat Outbound Hutan Pinus Malang", "Outbound Batu Malang", "Fasilitator Bersertifikat BNSP", "Perlengkapan Lapangan Hutan", "Keamanan Outbound", "Destinasi Wisata Batu Malang"]
 readingTime: "6 menit baca"
-coverImage: "../../assets/images/tips-outbound-batu-malang-hutan.jpg"
-coverAlt: "Fasilitator memberikan pengarahan keselamatan sesuai tips outbound Batu Malang di area hutan pinus"
+coverImage: "../../assets/images/fasilitator-briefing-keselamatan-hutan-pinus.webp"
+coverAlt: "Fasilitator outbound bertopi hijau dengan tali peluit oranye memberikan pengarahan keselamatan kepada peserta yang duduk di tengah hutan pinus"
 featured: true
 faqs:
   - q: "Apakah kegiatan outbound di hutan pinus Batu Malang tetap bisa berjalan saat gerimis?"
@@ -66,7 +66,7 @@ Jangan hanya membandingkan harga paket terendah tanpa menanyakan pengalaman pema
 
 Perlengkapan pribadi wajib bagi peserta outbound di hutan pinus meliputi sepatu beralur dalam, pakaian olahraga lentur, baju ganti lengkap, jaket tipis, losion antiserangga, serta obat pribadi.
 
-![Sepatu trekking beralur dalam, pakaian lapangan, dan jas hujan lipat untuk outbound hutan pinus Malang](../../assets/images/perlengkapan-outbound-pinus-malang.jpg)
+![Sepatu trekking cokelat, celana kargo hijau, kaos biru, jas hujan lipat oranye, dan ransel abu-abu tertata di atas bangku kayu di jalur hutan pinus](../../assets/images/perlengkapan-outbound-di-bangku-kayu-hutan-pinus.webp)
 
 Menyampaikan daftar bawaan ini minimal tiga hari sebelum acara membantu seluruh peserta datang dalam kondisi siap beraktivitas.
 

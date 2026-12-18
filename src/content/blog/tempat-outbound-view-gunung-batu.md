@@ -12,8 +12,8 @@ schemaType: "ItemList"
 category: "Lokasi & Panorama"
 tags: ["tempat outbound view gunung batu", "Outbound Batu Malang", "Destinasi Wisata Batu Malang", "Gunung Arjuno", "Gunung Panderman", "Coban Talun", "Coban Rondo", "Gunung Banyak", "Kaliwatu"]
 readingTime: "8 menit baca"
-coverImage: "../../assets/images/tempat-outbound-view-gunung-batu-arjuno.jpg"
-coverAlt: "Lapangan rumput hijau tempat outbound view gunung Batu dengan latar gagah Gunung Arjuno"
+coverImage: "../../assets/images/lapangan-outbound-pemandangan-gunung-arjuno.webp"
+coverAlt: "Lapangan rumput hijau terbuka yang dikelilingi pepohonan pinus menghadap langsung panorama gagah Gunung Arjuno di Kota Batu"
 featured: true
 faqs:
   - q: "Tempat outbound view gunung Batu mana yang paling ramah untuk rombongan membawa bus besar?"
@@ -91,7 +91,7 @@ Selain area permainan ringan di sekitar Taman Langit dan Omah Kayu, peserta yang
 
 Coban Rondo dikenal sebagai salah satu area perkemahan dan lapangan outbound terbesar di Malang Raya dengan dikelilingi tebing perbukitan hijau yang sejuk.
 
-![Peserta outbound Batu Malang mengikuti permainan kelompok di area perbukitan pinus berlatar gunung](../../assets/images/gathering-outbound-batu-malang-pinus.jpg)
+![Peserta gathering berkaos toska dan putih bekerja sama menarik tali penyeimbang bola di atas papan kayu bundar di lapangan pinus berlatar gunung](../../assets/images/permainan-keseimbangan-tali-bola-latar-gunung.webp)
 
 Keunggulan utamanya adalah kapasitas lapangan yang sanggup menampung ratusan hingga ribuan peserta secara bersamaan, lengkap dengan area parkir bus besar, taman labirin, dan arena panahan.
 

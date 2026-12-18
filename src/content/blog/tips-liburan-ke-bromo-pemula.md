@@ -12,8 +12,8 @@ schemaType: "HowTo"
 category: "Tips Bromo"
 tags: ["tips liburan ke bromo pemula", "Taman Nasional Bromo Tengger Semeru", "Tiket Online Bromo", "Jeep Bromo 4x4", "Bukit Penanjakan", "Kawah Bromo", "Destinasi Wisata Jawa Timur", "Tips Travelling Jawa Timur"]
 readingTime: "8 menit baca"
-coverImage: "../../assets/images/tips-liburan-ke-bromo-pemula-sunrise.webp"
-coverAlt: "Wisatawan menikmati matahari terbit dengan menerapkan tips liburan ke Bromo pemula"
+coverImage: "../../assets/images/wisatawan-sunrise-king-kong-hill-bromo.webp"
+coverAlt: "Tiga wisatawan berjaket tebal dan kupluk rajut berdiri di pagar kayu gardu pandang King Kong Hill menyaksikan matahari terbit di atas lautan awan Gunung Bromo"
 featured: true
 faqs:
   - q: "Apakah liburan ke Gunung Bromo cocok untuk yang belum pernah mendaki gunung?"
@@ -97,7 +97,7 @@ Meskipun biaya totalnya lebih tinggi dibandingkan open trip per orang, pembagian
 
 Pintu masuk paling ramah bagi pemula adalah jalur Cemoro Lawang Probolinggo dan Tumpang Malang, dengan rangkaian spot utama Penanjakan, Kawah Bromo, Pasir Berbisik, serta Savana Teletubbies.
 
-![Kendaraan jip 4x4 dan jalur menuju Kawah Bromo bagi wisatawan pemula di Jawa Timur](../../assets/images/rombongan-jeep-kawah-bromo.webp)
+![Deretan jip Hardtop 4x4 warna-warni terparkir di lautan pasir berlatar Pura Luhur Poten dan kaldera Kawah Bromo di bawah langit pagi cerah](../../assets/images/deretan-jip-hardtop-lautan-pasir-bromo.webp)
 
 Setiap gerbang masuk memiliki keunggulan berbeda yang mudah disesuaikan dengan kota kedatangan Anda.
 

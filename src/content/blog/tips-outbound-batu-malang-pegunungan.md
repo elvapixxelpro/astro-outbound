@@ -12,8 +12,8 @@ schemaType: "HowTo"
 category: "Tips & Pegunungan"
 tags: ["tips outbound batu malang", "Vendor Outbound Batu", "Fasilitator Bersertifikat BNSP", "Perlengkapan Outbound Pegunungan", "Antisipasi Cuaca Batu", "Manajemen Risiko Lapangan", "Anggaran Gathering"]
 readingTime: "6 menit baca"
-coverImage: "../../assets/images/tips-outbound-batu-malang-fasilitator.jpg"
-coverAlt: "Fasilitator memandu permainan kerja sama tim sesuai standar tips outbound Batu Malang"
+coverImage: "../../assets/images/fasilitator-berrompi-memandu-peserta-pegunungan.webp"
+coverAlt: "Fasilitator outbound berrompi hijau memegang papan catatan memandu sesi pengarahan bersama peserta gathering di lapangan rumput pegunungan Batu"
 featured: true
 faqs:
   - q: "Berapa durasi paling ideal untuk satu sesi outbound di Batu Malang?"
@@ -64,7 +64,7 @@ Harga paket yang terlalu murah sering kali memotong kualitas fasilitator, konsum
 
 Perlengkapan wajib bagi peserta outbound di Kota Batu meliputi pakaian olahraga menyerap keringat, sepatu kets antiselip, jaket tipis penahan angin, baju ganti lengkap, serta obat pribadi.
 
-![Pakaian olahraga, sepatu antiselip, dan jaket tipis untuk kegiatan outbound di pegunungan Batu](../../assets/images/perlengkapan-outbound-gunung-batu.jpg)
+![Kaos olahraga biru, jaket gunung hijau zaitun, sepatu trekking, dan kacamata hitam tertata rapi di atas meja kayu berlatar hutan pinus berkabut](../../assets/images/jaket-gunung-kaos-sepatu-meja-kayu-pinus.webp)
 
 Udara pagi di lereng Gunung Arjuno dan Panderman terasa sejuk menusuk, namun tubuh akan cepat berkeringat ketika sesi permainan aktif dimulai. Bagikan daftar bawaan berikut kepada seluruh peserta beberapa hari sebelum hari keberangkatan.
 

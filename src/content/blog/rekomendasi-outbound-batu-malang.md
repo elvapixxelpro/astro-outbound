@@ -12,8 +12,8 @@ schemaType: "ItemList"
 category: "Rekomendasi Lokasi"
 tags: ["rekomendasi outbound batu malang", "Destinasi wisata Batu Malang", "Coban Rondo", "Coban Talun", "Coban Rais", "Kaliwatu Rafting", "Selecta Batu", "Batu Flower Garden", "Jatim Park"]
 readingTime: "6 menit baca"
-coverImage: "../../assets/images/coban-rondo-rekomendasi-outbound-batu-malang.jpg"
-coverAlt: "Lapangan luas di tengah hutan pinus Coban Rondo sebagai rekomendasi outbound Batu Malang"
+coverImage: "../../assets/images/wahana-flying-fox-hutan-pinus-batu.webp"
+coverAlt: "Peserta outbound mengenakan helm pengaman dan harness meluncur pada wahana flying fox di antara pepohonan pinus kawasan wisata Batu Malang"
 featured: true
 faqs:
   - q: "Apakah semua lokasi rekomendasi outbound Batu Malang bisa diakses oleh bus besar?"
@@ -55,7 +55,7 @@ Berikut lima lokasi utama yang paling sering dipilih:
 
 Destinasi wisata Batu Malang yang paling praktis dikunjungi setelah sesi outbound pagi meliputi Museum Angkut, Jatim Park, Flora Wisata Santerra de Laponte, dan Alun-Alun Kota Batu.
 
-![Taman bunga dan area rekreasi keluarga di destinasi wisata Batu Malang](../../assets/images/destinasi-wisata-batu-malang-selecta.jpg)
+![Hamparan taman bunga warna-warni bertingkat dan jalur jalan kaki di area wisata keluarga Selecta Batu Malang](../../assets/images/hamparan-taman-bunga-selecta-batu.webp)
 
 Karena sesi outbound biasanya selesai sekitar pukul 13.00 atau 14.00 WIB setelah makan siang, rombongan masih memiliki waktu luang untuk berekreasi santai:
 

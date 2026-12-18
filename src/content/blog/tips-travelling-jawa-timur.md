@@ -12,8 +12,8 @@ schemaType: "HowTo"
 category: "Travelling Jawa Timur"
 tags: ["tips travelling jawa timur", "Destinasi Wisata Jawa Timur", "Travelling Jawa Timur", "Kereta Api KAI", "Tips Liburan ke Bromo Pemula", "Manajemen Anggaran Wisata", "Kota Malang dan Batu"]
 readingTime: "7 menit baca"
-coverImage: "../../assets/images/tips-travelling-jawa-timur-pemula.webp"
-coverAlt: "Pelancong menyiapkan peta perjalanan dan jadwal kereta sebagai bagian tips travelling Jawa Timur"
+coverImage: "../../assets/images/meja-kereta-peta-rute-panorama-bromo.webp"
+coverAlt: "Peta lipat perjalanan, ponsel penunjuk rute, buku catatan, kacamata, dan kopi di meja kayu gerbong kereta dengan pemandangan kawah Gunung Bromo di balik jendela"
 featured: true
 faqs:
   - q: "Berapa hari waktu paling ideal bagi pemula untuk travelling Jawa Timur bersama agenda Bromo?"
@@ -66,7 +66,7 @@ Berdasarkan laporan PT Kereta Api Indonesia (KAI) tahun 2024, koridor Daop 8 Sur
 
 Destinasi wisata Jawa Timur yang paling mudah disambungkan setelah dari Bromo meliputi Kota Batu, Air Terjun Madakaripura, Air Terjun Tumpak Sewu, Taman Nasional Baluran, dan Kawah Ijen.
 
-![Pemandangan air terjun dan kawasan wisata sejuk di destinasi wisata Jawa Timur dekat Bromo](../../assets/images/destinasi-lanjutan-jawa-timur.webp)
+![Pemandangan air terjun tirai bertingkat di tebing batu berlumut hijau Madakaripura dengan berkas sinar matahari pagi di kawasan wisata Jawa Timur](../../assets/images/air-terjun-madakaripura-tebing-hijau-jawa-timur.webp)
 
 Pemilihan lokasi lanjutan sebaiknya disesuaikan dengan sisa hari cuti dan arah kepulangan Anda.
 

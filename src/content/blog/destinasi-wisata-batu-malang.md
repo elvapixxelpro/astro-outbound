@@ -13,8 +13,8 @@ schemaType: "ItemList"
 category: "Destinasi Wisata"
 tags: ["destinasi wisata batu malang", "Outbound Batu Malang", "Coban Rondo", "Coban Talun", "Coban Rais", "Taman Rekreasi Selecta", "Wisata Petik Apel", "Jatim Park"]
 readingTime: "7 menit baca"
-coverImage: "../../assets/images/destinasi-wisata-batu-malang-coban-rondo.jpg"
-coverAlt: "Kawasan hutan pinus Coban Rondo sebagai destinasi wisata Batu Malang favorit untuk outbound"
+coverImage: "../../assets/images/taman-labirin-hutan-pinus-coban-rondo.webp"
+coverAlt: "Taman labirin hijau di tengah hutan pinus Coban Rondo dengan pemandangan air terjun di kejauhan sebagai destinasi wisata Batu Malang"
 featured: true
 faqs:
   - q: "Destinasi wisata Batu Malang mana yang paling cocok untuk rombongan di atas 100 orang?"
@@ -70,7 +70,7 @@ Area ini sangat populer untuk kegiatan *team building* perusahaan, *offroad* jip
 
 Bagi rombongan keluarga besar karyawan atau instansi yang membawa anak-anak dan peserta lintas usia, Taman Rekreasi Selecta adalah pilihan yang sangat ramah.
 
-![Hamparan taman bunga di Selecta yang menjadi bagian destinasi wisata Batu Malang untuk keluarga](../../assets/images/taman-bunga-selecta-batu-malang.jpg)
+![Hamparan taman bunga warna-warni bertingkat dan jalan setapak batu di Taman Rekreasi Selecta Batu Malang](../../assets/images/hamparan-taman-bunga-selecta-batu.webp)
 
 Daya tarik utamanya meliputi hamparan taman bunga warna-warni, kolam renang air pegunungan yang jernih, area bermain anak, serta lapangan terbuka untuk permainan ringan.
 

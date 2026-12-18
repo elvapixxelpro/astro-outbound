@@ -13,8 +13,8 @@ schemaType: "HowTo"
 category: "Rute & Akses"
 tags: ["rute ke lokasi outbound batu", "Tol Pandaan Malang", "Gerbang Tol Singosari", "Jalur Karangploso", "Jalur Alternatif Pujon", "Bus Pariwisata Batu", "Coban Rondo", "Coban Rais", "Kaliwatu"]
 readingTime: "8 menit baca"
-coverImage: "../../assets/images/rute-ke-lokasi-outbound-batu-tol.jpg"
-coverAlt: "Akses Gerbang Tol Singosari menuju rute ke lokasi outbound Batu yang mulus untuk rombongan"
+coverImage: "../../assets/images/gerbang-tol-singosari-bus-pariwisata-malang.webp"
+coverAlt: "Bus pariwisata putih dan kendaraan pribadi melintasi gerbang tol berlatar pegunungan sebagai jalur utama rute menuju lokasi outbound Kota Batu"
 featured: true
 faqs:
   - q: "Berapa lama waktu tempuh dari Surabaya ke lokasi outbound di Kota Batu?"
@@ -101,7 +101,7 @@ Sambil merencanakan rute dari Kota Malang, panitia juga dapat memetakan berbagai
 
 Rute ke lokasi outbound Batu dari arah Kediri dan Jombang melewati jalur barat Pare, Kandangan, Kasembon, dan Pujon, sedangkan rombongan dari Blitar melintasi Kepanjen lalu naik melalui Dau.
 
-![Jalan beraspal lebar menuju kawasan perbukitan dan hutan pinus lokasi outbound di Kota Batu](../../assets/images/jalur-perbukitan-outbound-batu.jpg)
+![Ruas jalan beraspal mulus dan berkelok yang diapit pepohonan pinus rimbun menuju kawasan lokasi outbound di perbukitan Kota Batu](../../assets/images/jalan-beraspal-perbukitan-hutan-pinus-batu.webp)
 
 Kedua koridor ini memiliki karakter jalan pegunungan yang berkelok namun sudah beraspal baik dan dilalui kendaraan antarkota setiap hari.
 

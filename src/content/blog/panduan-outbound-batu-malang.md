@@ -12,8 +12,8 @@ schemaType: "Article"
 category: "Informasi Utama"
 tags: ["outbound batu malang", "Outbound Malang", "Team building", "Wisata alam Batu", "Rafting Batu", "Coban Rondo", "Coban Rais", "Provider outbound Malang"]
 readingTime: "8 menit baca"
-coverImage: "../../assets/images/kegiatan-outbound-batu-malang.jpg"
-coverAlt: "Peserta melakukan permainan kerja sama tim saat kegiatan outbound Batu Malang di area hutan pinus"
+coverImage: "../../assets/images/lomba-bakiak-kayu-kelompok-hutan-pinus.webp"
+coverAlt: "Tim peserta outbound melangkah kompak dalam permainan bakiak kayu panjang di lapangan rumput hutan pinus Batu Malang"
 featured: true
 faqs:
   - q: "Berapa jumlah minimal peserta untuk memesan paket outbound Batu Malang?"
@@ -75,7 +75,7 @@ Memahami alur kerja ini membantu panitia berkoordinasi secara efektif dengan pen
 
 Lokasi populer untuk outbound di Batu Malang meliputi kawasan hutan pinus Coban Rondo, Coban Rais, Taman Wisata Selecta, Kaliwatu Rafting, serta berbagai resor berhalaman luas di Kota Batu.
 
-![Area lapangan hijau yang luas dan sejuk untuk lokasi outbound Batu Malang](../../assets/images/lokasi-outbound-batu-malang.jpg)
+![Lapangan rumput outbound yang luas dengan gazebo kayu dan wahana tali low ropes di tengah hutan pinus berlatar pegunungan Batu Malang](../../assets/images/lapangan-outbound-gazebo-low-ropes-hutan-pinus.webp)
 
 Setiap lokasi memiliki karakter medan, kapasitas peserta, dan fasilitas pendukung yang berbeda. Kawasan hutan pinus seperti Coban Rondo dan Coban Talun sangat cocok untuk rombongan besar yang menginginkan suasana alam asri serta aktivitas tambahan seperti berkemah atau *offroad*.
 

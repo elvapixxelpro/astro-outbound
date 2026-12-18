@@ -13,8 +13,8 @@ schemaType: "Article"
 category: "Kegiatan Outbound"
 tags: ["kegiatan outbound batu malang", "Outbound Batu Malang", "Team building", "Fun games", "Rafting Batu", "Offroad Batu", "Provider outbound Malang"]
 readingTime: "8 menit baca"
-coverImage: "../../assets/images/simulasi-kegiatan-outbound-batu-malang.jpg"
-coverAlt: "Peserta mengikuti simulasi kerja sama tim dalam kegiatan outbound Batu Malang di lapangan hijau"
+coverImage: "../../assets/images/permainan-lingkaran-tim-berlatar-pegunungan-batu.webp"
+coverAlt: "Peserta berseragam biru bermain permainan lingkaran kerja sama tim dengan kerucut latihan di lapangan rumput berlatar pegunungan Batu Malang"
 featured: false
 faqs:
   - q: "Berapa jumlah minimal peserta untuk memesan kegiatan outbound Batu Malang?"
@@ -75,7 +75,7 @@ Setiap jenis kegiatan memiliki tingkat intensitas fisik dan tujuan yang berbeda.
 
 Penyelenggaraan kegiatan outbound Batu Malang berjalan melalui tahap konsultasi tujuan, pemilihan lokasi dan paket, penyusunan *rundown*, pelaksanaan bersama fasilitator, hingga sesi evaluasi akhir.
 
-![Fasilitator memandu permainan kekompakan saat kegiatan outbound Batu Malang](../../assets/images/sesi-team-building-outbound-batu-malang.jpg)
+![Peserta kegiatan outbound Batu Malang bekerja sama melangkah dalam permainan bakiak kayu beregu di hutan pinus](../../assets/images/lomba-bakiak-kayu-kelompok-hutan-pinus.webp)
 
 Memahami alur kerja ini membantu panitia berkoordinasi secara rapi dengan penyedia jasa (*provider*) sehingga jadwal acara berjalan tepat waktu:
 

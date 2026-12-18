@@ -12,8 +12,8 @@ schemaType: "HowTo"
 category: "Tips & Persiapan"
 tags: ["tips outbound batu malang", "Persiapan wisata alam", "Perlengkapan outbound", "Keselamatan kegiatan luar ruang", "Cuaca Kota Batu", "Pakaian outbound", "P3K wisata alam"]
 readingTime: "6 menit baca"
-coverImage: "../../assets/images/tips-persiapan-wisata-alam-cover.jpg"
-coverAlt: "Peserta wisata alam berjalan bersama di jalur hutan pinus Batu Malang dengan perlengkapan lengkap"
+coverImage: "../../assets/images/empat-wisatawan-membaca-peta-jalur-hutan-pinus.webp"
+coverAlt: "Empat wisatawan memakai pakaian olahraga dan ransel berjalan di jalur setapak hutan pinus Batu Malang sambil berdiskusi melihat peta rute"
 featured: true
 faqs:
   - q: "Pakaian apa yang paling cocok jika kegiatan outbound digabung dengan arung jeram (rafting)?"
@@ -55,7 +55,7 @@ Banyak peserta kurang nyaman saat bermain karena salah memilih pakaian atau sepa
 
 Langkah persiapan wisata alam yang aman dimulai dari pemeriksaan kondisi kesehatan peserta, pengecekan cuaca harian, pembagian informasi jadwal secara jelas, hingga penyiapan kotak P3K rombongan.
 
-![Pemanasan bersama sebelum memulai kegiatan sebagai bagian dari persiapan wisata alam](../../assets/images/persiapan-wisata-alam-batu-malang.jpg)
+![Rombongan peserta melakukan sesi peregangan pemanasan bersama dalam lingkaran di tengah hutan pinus sebelum wisata alam dimulai](../../assets/images/lingkaran-peregangan-pemanasan-outbound-pinus.webp)
 
 1. **Data kondisi kesehatan dan pantangan makan peserta:** Panitia perlu mencatat peserta yang memiliki riwayat penyakit tertentu (seperti riwayat cedera lutut, jantung, atau alergi makanan) lalu menyampaikannya kepada tim fasilitator sebelum hari pelaksanaan.
 2. **Pastikan peserta sarapan cukup sebelum kegiatan:** Aktivitas luar ruang di udara dingin membakar energi lebih cepat. Sarapan ringan namun bergizi mencegah pusing atau lemas di tengah permainan.

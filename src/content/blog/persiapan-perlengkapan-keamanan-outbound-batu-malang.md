@@ -13,8 +13,8 @@ schemaType: "HowTo"
 category: "Keamanan & Persiapan"
 tags: ["tips outbound batu malang", "Outbound Batu Malang", "Perlengkapan outbound", "Pakaian outbound", "Cuaca Kota Batu", "Keselamatan kegiatan luar ruang", "P3K lapangan"]
 readingTime: "6 menit baca"
-coverImage: "../../assets/images/perlengkapan-tips-outbound-batu-malang.jpg"
-coverAlt: "Sepatu olahraga antiselip, jaket, dan botol minum sebagai perlengkapan tips outbound Batu Malang"
+coverImage: "../../assets/images/sepatu-trekking-jaket-tumbler-ransel-outbound.webp"
+coverAlt: "Perlengkapan outbound berupa sepatu trekking antiselip, jaket lapangan hijau, topi krem, botol minum tumbler, dan ransel hitam di atas alas kayu"
 featured: false
 faqs:
   - q: "Pakaian apa yang paling cocok jika outbound digabung dengan arung jeram?"
@@ -56,7 +56,7 @@ Salah memilih pakaian atau alas kaki sering membuat peserta tidak leluasa berger
 
 Langkah menjaga keamanan dan stamina selama outbound Batu Malang dimulai dari pendataan kesehatan peserta, sarapan cukup, pemanasan yang benar, hingga kepatuhan terhadap arahan fasilitator.
 
-![Peserta melakukan pemanasan bersama sebelum memulai permainan outbound Batu Malang](../../assets/images/pemanasan-outbound-batu-malang.jpg)
+![Peserta berdiri membentuk lingkaran melakukan gerakan peregangan dan pemanasan pagi di lapangan hutan pinus sebelum permainan outbound dimulai](../../assets/images/lingkaran-peregangan-pemanasan-outbound-pinus.webp)
 
 1. **Catat kondisi kesehatan peserta sejak awal:** Panitia perlu mendata peserta yang memiliki riwayat cedera lutut, asma, atau alergi makanan lalu melaporkannya kepada tim fasilitator sebelum hari pelaksanaan.
 2. **Pastikan seluruh peserta sudah sarapan:** Aktivitas fisik di udara sejuk membakar energi lebih cepat sehingga sarapan bergizi sangat penting untuk mencegah pusing atau lemas di tengah sesi.
